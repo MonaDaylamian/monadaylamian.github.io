@@ -1,0 +1,50 @@
+<div class="compass-workflows">
+
+<figure class="cc-figure"><div class="cc-viewport" tabindex="0" role="region" aria-label="Technical workflow diagram; scroll horizontally on narrow screens"><svg class="compass-diagram" viewBox="0 0 1000 690" role="img" aria-labelledby="cc-technical-title cc-technical-desc" xmlns="http://www.w3.org/2000/svg"><title id="cc-technical-title">Community intelligence — technical workflow</title><desc id="cc-technical-desc">Source-specific deterministic pipelines and optional WhatsApp LLM extraction converge into privacy-bounded reports. Owner review precedes authorized release; public demo uses synthetic data only.</desc><defs><marker id="cc-technical-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 4.5 L0 9Z" class="cc-arrow"/></marker></defs>
+<text x="20" y="30" class="cc-label">PRIVATE INPUTS</text>
+<text x="265" y="30" class="cc-label">DETERMINISTIC PROCESSING</text>
+<text x="640" y="271" class="cc-label">OPTIONAL APPLIED AI</text>
+<text x="265" y="535" class="cc-label">CONTROLLED RELEASE</text>
+<path class="cc-track det" d="M215 97 H265"/><path class="cc-motion det" d="M215 97 H265" marker-end="url(#cc-technical-arrow)"/>
+<path class="cc-track det" d="M215 215 H265"/><path class="cc-motion det" d="M215 215 H265" marker-end="url(#cc-technical-arrow)"/>
+<path class="cc-track det" d="M215 343 H265"/><path class="cc-motion det" d="M215 343 H265" marker-end="url(#cc-technical-arrow)"/>
+<path class="cc-track ai" d="M590 343 H640"/><path class="cc-motion ai" d="M590 343 H640" marker-end="url(#cc-technical-arrow)"/>
+<path class="cc-track det" d="M590 97 H615 V418 H540 V438"/><path class="cc-motion det" d="M590 97 H615 V418 H540 V438" marker-end="url(#cc-technical-arrow)"/>
+<path class="cc-track det" d="M590 215 H615"/><path class="cc-motion det" d="M590 215 H615" marker-end="url(#cc-technical-arrow)"/>
+<path class="cc-track det" d="M427 395 V438"/><path class="cc-motion det" d="M427 395 V438" marker-end="url(#cc-technical-arrow)"/>
+<path class="cc-track ai" d="M810 395 V438"/><path class="cc-motion ai" d="M810 395 V438" marker-end="url(#cc-technical-arrow)"/>
+<path class="cc-track " d="M427 516 V551"/><path class="cc-motion " d="M427 516 V551" marker-end="url(#cc-technical-arrow)"/>
+<path class="cc-track " d="M590 589 H640"/><path class="cc-motion " d="M590 589 H640" marker-end="url(#cc-technical-arrow)"/>
+<g class="cc-node "><rect x="20" y="55" width="195" height="84" rx="12"/><text x="117.5" y="92.0" text-anchor="middle" class="cc-title">LinkedIn exports</text>
+<text x="117.5" y="112.0" text-anchor="middle" class="cc-sub">Platform metrics</text>
+</g>
+<g class="cc-node "><rect x="20" y="173" width="195" height="84" rx="12"/><text x="117.5" y="210.0" text-anchor="middle" class="cc-title">Meetup reports</text>
+<text x="117.5" y="230.0" text-anchor="middle" class="cc-sub">PDF / CSV</text>
+</g>
+<g class="cc-node "><rect x="20" y="291" width="195" height="104" rx="12"/><text x="117.5" y="338.0" text-anchor="middle" class="cc-title">WhatsApp export</text>
+<text x="117.5" y="358.0" text-anchor="middle" class="cc-sub">Conversation data</text>
+</g>
+<g class="cc-node det"><rect x="265" y="55" width="325" height="84" rx="12"/><text x="427.5" y="92.0" text-anchor="middle" class="cc-title">Import &amp; normalize</text>
+<text x="427.5" y="112.0" text-anchor="middle" class="cc-sub">Rule-based topic classification</text>
+</g>
+<g class="cc-node det"><rect x="265" y="173" width="325" height="84" rx="12"/><text x="427.5" y="210.0" text-anchor="middle" class="cc-title">Validate &amp; aggregate</text>
+<text x="427.5" y="230.0" text-anchor="middle" class="cc-sub">Attendance and event metrics</text>
+</g>
+<g class="cc-node det"><rect x="265" y="291" width="325" height="104" rx="12"/><text x="427.5" y="328.0" text-anchor="middle" class="cc-title">Parse &amp; reconstruct</text>
+<text x="427.5" y="348.0" text-anchor="middle" class="cc-sub">Member masking</text>
+<text x="427.5" y="367.0" text-anchor="middle" class="cc-sub">Conversation assembly</text>
+</g>
+<g class="cc-node ai"><rect x="640" y="291" width="340" height="104" rx="12"/><text x="810.0" y="328.0" text-anchor="middle" class="cc-title">Optional LLM extraction</text>
+<text x="810.0" y="348.0" text-anchor="middle" class="cc-sub">Structured signals · schema checks</text>
+<text x="810.0" y="367.0" text-anchor="middle" class="cc-sub">Evidence validation</text>
+</g>
+<g class="cc-node core"><rect x="265" y="438" width="715" height="78" rx="12"/><text x="622.5" y="472.0" text-anchor="middle" class="cc-title">Privacy-bounded reporting</text>
+<text x="622.5" y="492.0" text-anchor="middle" class="cc-sub">Aggregation · disclosure thresholds · optional aggregate-only AI interpretation</text>
+</g>
+<g class="cc-node release"><rect x="265" y="551" width="325" height="76" rx="12"/><text x="427.5" y="584.0" text-anchor="middle" class="cc-title">Owner review &amp; release</text>
+<text x="427.5" y="604.0" text-anchor="middle" class="cc-sub">Validated report snapshots</text>
+</g>
+<g class="cc-node core"><rect x="640" y="551" width="340" height="76" rx="12"/><text x="810.0" y="584.0" text-anchor="middle" class="cc-title">Authorized dashboard</text>
+<text x="810.0" y="604.0" text-anchor="middle" class="cc-sub">Streamlit · Altair · platform analytics</text>
+</g></svg></div></figure>
+</div>

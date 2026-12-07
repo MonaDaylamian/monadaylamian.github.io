@@ -1,0 +1,160 @@
+{
+  "headline": "Solutions that turn complexity into value.",
+  "intro": "I am a senior software engineer with 10+ years of experience delivering enterprise B2B platforms, multi-tenant SaaS applications, data integrations and applied AI solutions.",
+  "capabilities": [
+    {
+      "title": "Applied AI & orchestration",
+      "description": "Evidence-grounded extraction, structured outputs, validation and human-reviewed releases.",
+      "skills": [
+        "Python",
+        "Pandas",
+        "OpenAI Responses API",
+        "JSON Schema",
+        "LLM orchestration",
+        "pytest",
+        "Streamlit"
+      ]
+    },
+    {
+      "title": "Software architecture & delivery",
+      "description": "Maintainable domain models, reusable services, role-aware applications and automated delivery.",
+      "skills": [
+        "PHP",
+        "Symfony",
+        "C# / .NET",
+        "ASP.NET",
+        "JavaScript",
+        "Doctrine ORM",
+        "PHPUnit",
+        "Git",
+        "CI/CD"
+      ]
+    },
+    {
+      "title": "Data & integrations",
+      "description": "Validated data flows, relational modelling, synchronization and enterprise API integration.",
+      "skills": [
+        "SQL",
+        "MySQL",
+        "SQL Server",
+        "ETL",
+        "REST APIs",
+        "SAP",
+        "Power BI",
+        "Postman"
+      ]
+    },
+    {
+      "title": "Product thinking",
+      "description": "Translate business needs into workflows, requirements and useful product outcomes.",
+      "skills": [
+        "Stakeholder alignment",
+        "BPMN",
+        "Acceptance criteria",
+        "KPI definition",
+        "Agile / Scrum"
+      ]
+    }
+  ],
+  "learning": [
+    "RAG fundamentals",
+    "Agentic AI fundamentals"
+  ],
+  "experience": [
+    {
+      "period": "2026 – Present",
+      "role": "Technical Board Member – Applied AI Engineering",
+      "organization": "Rotterdam Women in Tech",
+      "summary": "Design and deploy privacy-aware AI solutions, combining deterministic workflows with LLM orchestration, evidence traceability and evaluation. Contribute to technical workshops, peer project reviews and industry partnerships.",
+      "id": "rwit",
+      "project_slugs": [
+        "community-compass"
+      ]
+    },
+    {
+      "period": "2020–2025",
+      "role": "Senior Software Engineer",
+      "organization": "&beyond Engineering",
+      "summary": "Combined hands-on software engineering with technical product ownership, working with stakeholders to define business requirements, rules and workflows. Designed maintainable architectures, data models and API integrations, taking enterprise solutions from discovery through delivery.",
+      "id": "beyond-engineering",
+      "project_slugs": [
+        "enterprise-learning",
+        "order-management",
+        "nps-analytics"
+      ]
+    },
+    {
+      "period": "2012–2014",
+      "role": "Senior Software Engineer",
+      "organization": "UVECO",
+      "summary": "Partnered with corporate clients to translate HR assessment requirements into reliable automated reporting and tailored insights.",
+      "id": "uveco",
+      "project_slugs": [
+        "disc-ppa-reporting"
+      ]
+    },
+    {
+      "period": "2004–2012",
+      "role": "Senior Software Engineer",
+      "organization": "Radman IT Development",
+      "summary": "Led full-stack development and technical product ownership of enterprise applications, and collaborated on the design of a workflow management framework for the National Iranian Oil Company (NIOC).",
+      "id": "radman",
+      "project_slugs": [
+        "school-information-lms",
+        "efqm-business-excellence"
+      ]
+    }
+  ],
+  "education": [
+    "B.Sc. Software Engineering — University of Science & Culture, 2004",
+    "Microsoft Enterprise Product Management Fundamentals — 2025"
+  ],
+  "contributions": [
+    "Data Expo 2026 — speaker and presenter representing Rotterdam Women in Tech",
+    "We Make Trouble Hackathon 2026 — mapped travel-planning workflows and designed an AI-assisted pilot MVP for supplier selection and itinerary generation."
+  ],
+  "philosophy": "Start with the business problem, make the workflow explicit, keep the architecture understandable, and validate the result. Use AI where it adds value, with deterministic control and human review where reliability matters.",
+  "intro_detail": "My approach combines hands-on software engineering, data integration, workflow automation and technical ownership. I apply the same engineering principles to LLM-powered workflows, with a focus on reliability, privacy and measurable business outcomes.",
+  "outcome_groups": [
+    {
+      "title": "Enterprise Onboarding E-Learning SaaS",
+      "slug": "enterprise-learning",
+      "description": "Automated a complex, manual company onboarding workflow, reducing training administration from two months to under one week.",
+      "metrics": [
+        {
+          "value": "35% → 60%",
+          "label": "Training completion"
+        },
+        {
+          "value": "+10%",
+          "label": "Training engagement"
+        },
+        {
+          "value": "+40%",
+          "label": "Customer renewal rates (contributed to improvement)"
+        }
+      ]
+    },
+    {
+      "title": "NPS Monitoring Dashboard",
+      "slug": "nps-analytics",
+      "description": "Improved SAP data synchronization and monitoring, while evolving analytics around customer needs.",
+      "metrics": [
+        {
+          "value": "75% → 92%",
+          "label": "Integration success rate (9/12 to 11/12 successful runs)"
+        },
+        {
+          "value": "2 additional companies",
+          "label": "Adoption within the holding group (contributed to expansion)"
+        }
+      ]
+    }
+  ],
+  "featured_project_slugs": [
+    "community-compass",
+    "enterprise-learning",
+    "nps-analytics",
+    "order-management"
+  ]
+}

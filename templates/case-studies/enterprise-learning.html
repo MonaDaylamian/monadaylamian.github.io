@@ -1,0 +1,49 @@
+<div class="learning-case">
+<section class="el-panel el-summary" aria-label="Product at a glance">
+<article class="card"><h2>Challenge</h2><p>Employee onboarding required extensive manual work in complex Excel files to map employees to required training, followed by planning and organizing in-person workshops. This delayed knowledge acquisition, and recurring knowledge renewal required the same effort all over again. Clients needed an automated, scalable learning process with clear progress visibility.</p></article>
+<article class="card"><h2>Capabilities</h2><p>Two role-specific platforms connect configurable multilingual content, employee imports, automatic learning roadmaps, interactive assessments, certification, notifications and management analytics.</p></article>
+<article class="card"><h2>Engineering &amp; quality</h2><p>Modular Symfony services, tenant-aware Doctrine queries, validated ETL, role-based authorization and asynchronous communication support reusable, configurable enterprise workflows.</p></article>
+<article class="card"><h2>Ownership &amp; impact</h2><p>My flagship enterprise product: end-to-end technical and product ownership across two delivered versions and three clients, from requirements and architecture to implementation and continuous improvement.</p></article>
+</section>
+<section class="section el-panel" aria-labelledby="el-impact"><p class="eyebrow">Delivered value</p><h2 id="el-impact">From manual administration to automated learning at scale</h2>
+<div class="el-metrics">
+<article class="card"><strong>3,000+</strong><span>Users served</span><small>First two years</small></article>
+<article class="card"><strong>15,000+</strong><span>Trainings completed</span><small>First two years</small></article>
+<article class="card"><strong>3</strong><span>Enterprise clients</span><small>+2 additional clients through existing-client business referrals</small></article>
+<article class="card"><strong>2 months → &lt;1 week</strong><span>Training administration</span></article>
+<article class="card"><strong>35% → 60%</strong><span>Training completion rate</span><small>+25 percentage points</small></article>
+<article class="card"><strong>+10%</strong><span>Training engagement</span></article>
+<article class="card"><strong>+40%</strong><span>Customer renewal rates</span><small>Contributed to reported improvement</small></article>
+</div><p class="muted el-footnote">Delivery figures and outcomes are reported in my CV and project account; not independently audited.</p></section>
+<section class="section el-panel"><p class="eyebrow">Product ownership</p><h2>One reusable product, three enterprise clients</h2>
+{{ flow([('Discover & define','Translate organizational training needs into configurable product requirements.'),('Architect & build','Design shared domain services, tenant-aware persistence and the two role-specific experiences.'),('Deliver & adapt','Deliver two versions for Hema, Menken Orlando and Leduc Fine Food; configure content, roles and policies.'),('Measure & improve','Use progress visibility and stakeholder feedback to refine onboarding, automation and reporting.')], 'End-to-end product lifecycle') }}
+</section>
+<section class="section"><p class="eyebrow">Product capabilities &amp; system architecture</p><h2>Two platforms, one connected learning lifecycle</h2><p class="lead">Administrators define the rules and monitor outcomes; employees follow personalized roadmaps, complete training and renew their knowledge. Shared business services connect both experiences.</p>
+{% include 'case-studies/enterprise-learning-workflows.html' %}
+<h3 class="el-subhead">Inside the automated learning lifecycle</h3>
+<div class="el-capabilities">
+<article class="card"><p class="eyebrow">Configuration</p><h3>Tenant &amp; organizational model</h3><p>Companies configure multilingual content, department structures (classrooms in the domain model), learning goals, progression levels, notification templates and renewal settings. HR, managers and coaches receive role-specific access.</p></article>
+<article class="card"><p class="eyebrow">Data engineering</p><h3>Validated employee ETL</h3><p>Excel imports use Wizaplace ETL and spreadsheet processing to trim fields, validate email, normalize usernames and roles, map company and classroom references, persist records and link employees to their learning context.</p></article>
+<article class="card"><p class="eyebrow">Business logic</p><h3>Rule-based learning assignment</h3><p>Department membership determines available learning goals. Prerequisite levels control progression and tailored onboarding guides employees toward their assigned training roadmap.</p></article>
+<article class="card"><p class="eyebrow">Automation</p><h3>Notifications &amp; renewal</h3><p>Reminder services evaluate active training, communication history, configured intervals and maximum reminder counts. Tenant policies drive knowledge renewal and retake notifications. Symfony Messenger routes email asynchronously and defines a failure transport.</p></article>
+<article class="card"><p class="eyebrow">Learning experience</p><h3>Interactive assessment &amp; certification</h3><p>Multimedia learning materials precede interactive questions. Server-side answer checking supplies immediate feedback and retry logic; successful completion leads to certification. Employees can revisit materials and retrieve certificates.</p></article>
+<article class="card"><p class="eyebrow">Analytics</p><h3>Progress &amp; operational reporting</h3><p>Role-specific views expose individual and departmental completion, remaining training and certificates. Filtered exports support weekly, monthly and annual HR reporting.</p></article>
+</div>
+<div class="el-panel el-tech"><article class="card"><h3>Technical specification</h3><dl class="el-spec">
+<dt>Application architecture</dt><dd>PHP · Symfony 5.4 · layered controllers, services, repositories and reusable domain logic</dd>
+<dt>Data engineering</dt><dd>Doctrine ORM · MySQL · Wizaplace ETL 1.3.1 · PhpSpreadsheet · relational tenant and learning models</dd>
+<dt>Workflow automation</dt><dd>Symfony Console reminder commands · Messenger · Mailer · failure transport · communication history</dd>
+<dt>Presentation</dt><dd>Twig · JavaScript · Bootstrap · interactive assessments · role-specific dashboards</dd>
+<dt>Localization &amp; content</dt><dd>Symfony Translation · translated entities · multilingual templates · GenAI-assisted content and asset creation (authoring aid, not runtime AI)</dd>
+<dt>Security &amp; quality</dt><dd>Tenant-aware query builders · role checks and voters · Symfony Validator · PHPUnit 9.5 unit and component test suites</dd>
+<dt>Delivery &amp; operations</dt><dd>Bitbucket CI/CD configuration · deployment scripts · Doctrine migrations · Raygun monitoring dependency</dd>
+</dl></article><article class="card"><h3>Engineering design decisions</h3><dl class="el-decisions">
+<dt>Multi-tenant services</dt><dd>Reuse · configurable policies · scoped access</dd>
+<dt>ETL pipeline</dt><dd>Validated bulk onboarding · repeatable transformations</dd>
+<dt>Messenger</dt><dd>Asynchronous email · decoupled request handling</dd>
+<dt>Rule-based lifecycle</dt><dd>Predictable assignment · completion · renewal</dd>
+<dt>Separate platform views</dt><dd>Role-specific usability · shared domain logic</dd>
+</dl></article></div>
+</section>
+<section class="section el-panel"><h2>Engineering quality &amp; maintainability</h2><div class="grid two"><article class="card"><h3>Authorization &amp; isolation</h3><p>Company-aware query builders, role hierarchy, user voters and dedicated role tests support access boundaries. Shared tenant logic requires regression coverage of cross-company access.</p></article><article class="card"><h3>Testability &amp; delivery</h3><p>The supplied source contains tests for employee import, email validation, notification services, assessment results, authorization roles and administrative reporting. Queue failure handling and deployment scripts support operational reliability.</p></article></div><p class="muted el-footnote">Confidential client application: this case study contains high-level architecture and original workflow diagrams only, not client source, credentials, employee data or proprietary training assets.</p></section>
+</div>

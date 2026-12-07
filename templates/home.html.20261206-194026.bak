@@ -1,0 +1,153 @@
+{% extends 'base.html' %}
+{% from 'components.html' import tags, project_card %}
+{% block main %}
+<link rel="stylesheet" href="{{ url('assets/workflow.css') }}">
+<link rel="stylesheet" href="{{ url('assets/home-refinement.css') }}?v=6ec7e8cbee">
+<section class="hero hero-highlight">
+  <div>
+    <p class="eyebrow"><span class="dot"></span> SOFTWARE ENGINEERING / APPLIED AI ENGINEERING / TECHNICAL OWNERSHIP</p>
+    <h1>Solutions that turn complexity into value.</h1>
+    <div class="hero-intro-copy"><p class="lead">I am a senior software engineer with 10+ years of experience delivering enterprise B2B platforms, multi-tenant SaaS applications, data integrations and applied AI solutions.</p>
+    <p class="lead">My approach combines hands-on software engineering, data integration, workflow automation and technical ownership. I apply the same engineering principles to LLM-powered workflows, with a focus on reliability, privacy and measurable business outcomes.</p></div>
+    <div class="actions">
+      <a class="button primary" href="{{ url('projects/') }}">Explore my work <span aria-hidden="true">→</span></a>
+      <a class="button" href="https://github.com/MonaDaylamian/Platform-Compass">GitHub ↗</a>
+      <a class="text-link" href="{{ url('assets/mona-daylamian-cv.pdf') }}">Download CV ↓</a>
+    </div>
+  </div>
+  <aside class="hero-panel expertise-panel">
+    <p class="eyebrow">EXPERTISE</p>
+    {% for capability in profile.capabilities %}
+      <article class="mini-card">
+        <h2>{{ capability.title }}</h2>
+        <p>{{ capability.description }}</p>
+      </article>
+    {% endfor %}
+  </aside>
+</section>
+
+<section class="section workflow-section" aria-labelledby="workflow-heading">
+  <div class="section-heading">
+    <p class="eyebrow">HOW I BUILD SOLUTIONS</p>
+    <h2 id="workflow-heading">Engineering that connects business context, architecture and controlled AI execution.</h2>
+    <p class="lead compact">This reflects how I typically work: start from the real need, shape the architecture and data boundaries, combine deterministic logic with applied AI where appropriate, and validate the result before it reaches users.</p>
+  </div>
+  <div class="workflow-shell">
+    <!-- portfolio-workflow-layout-v2:start -->
+    <div class="workflow-viewport" role="region" aria-label="Engineering workflow diagram; scroll horizontally on narrow screens" tabindex="0">
+      <svg class="workflow-diagram" viewBox="0 0 880 540" role="img" aria-labelledby="workflow-title workflow-desc">
+        <title id="workflow-title">Workflow showing how Mona builds solutions</title>
+        <desc id="workflow-desc">Business needs lead to software architecture and data boundaries. Deterministic workflows and applied AI are combined where appropriate, with validation, privacy and reliability supporting delivered business value.</desc>
+        <defs>
+          <marker id="arrow-end" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z"/></marker>
+          <linearGradient id="det-grad"><stop offset="0" stop-color="#249d9d" stop-opacity=".15"/><stop offset="1" stop-color="#249d9d" stop-opacity=".04"/></linearGradient>
+          <linearGradient id="ai-grad"><stop offset="0" stop-color="#a86cc1" stop-opacity=".15"/><stop offset="1" stop-color="#a86cc1" stop-opacity=".04"/></linearGradient>
+        </defs>
+        <g class="node core">
+          <rect x="250" y="18" width="380" height="84" rx="16"/>
+          <text x="440" y="44" text-anchor="middle" class="node-title">Business needs</text>
+          <text x="440" y="65" text-anchor="middle" class="node-sub">Discovery · Stakeholder alignment</text>
+          <text x="440" y="83" text-anchor="middle" class="node-sub">Problem framing</text>
+        </g>
+        <path class="flow-track vertical" d="M440 102 V134" marker-end="url(#arrow-end)"/>
+        <g class="node core">
+          <rect x="218" y="140" width="444" height="86" rx="16"/>
+          <text x="440" y="166" text-anchor="middle" class="node-title">Software architecture &amp; data boundaries</text>
+          <text x="440" y="188" text-anchor="middle" class="node-sub">System design · Integrations</text>
+          <text x="440" y="206" text-anchor="middle" class="node-sub">Ownership decisions</text>
+        </g>
+        <path class="flow-track junction" d="M440 226 V248"/>
+        <path class="flow-track det branch" d="M440 248 H220 V270" marker-end="url(#arrow-end)"/>
+        <path class="flow-track ai branch" d="M440 248 H660 V270" marker-end="url(#arrow-end)"/>
+        <g class="node branch det-node">
+          <rect x="20" y="276" width="400" height="124" rx="16"/>
+          <text x="220" y="302" text-anchor="middle" class="node-title">Deterministic workflows</text>
+          <text x="220" y="324" text-anchor="middle" class="node-sub">Rules · ETL · Workflow automation</text>
+          <text x="220" y="342" text-anchor="middle" class="node-sub">Integration logic</text>
+          <text x="220" y="367" text-anchor="middle" class="node-note">Where predictability, control and</text>
+          <text x="220" y="384" text-anchor="middle" class="node-note">operational reliability matter most</text>
+        </g>
+        <g class="node branch ai-node">
+          <rect x="460" y="276" width="400" height="124" rx="16"/>
+          <text x="660" y="302" text-anchor="middle" class="node-title">Applied AI execution</text>
+          <text x="660" y="324" text-anchor="middle" class="node-sub">LLMs · Structured outputs</text>
+          <text x="660" y="342" text-anchor="middle" class="node-sub">Evidence-grounded extraction</text>
+          <text x="660" y="367" text-anchor="middle" class="node-note">Used where intelligence adds value,</text>
+          <text x="660" y="384" text-anchor="middle" class="node-note">with explicit boundaries and checks</text>
+        </g>
+        <path class="flow-track det junction" d="M220 400 V424 H440"/>
+        <path class="flow-track ai junction" d="M660 400 V424 H440"/>
+        <path class="flow-track vertical" d="M440 424 V450" marker-end="url(#arrow-end)"/>
+        <g class="node core result">
+          <rect x="218" y="456" width="444" height="66" rx="16"/>
+          <text x="440" y="482" text-anchor="middle" class="node-title">Delivered business value</text>
+          <text x="440" y="505" text-anchor="middle" class="node-sub">Validation · Privacy · Reliability</text>
+        </g>
+      </svg>
+    </div>
+    <!-- portfolio-workflow-layout-v2:end -->
+
+    <div class="workflow-legend">
+      <article class="outcomes-panel product-outcomes" aria-labelledby="outcomes-heading">
+        <p class="eyebrow">Delivered value</p>
+        <h3 id="outcomes-heading">Results in numbers</h3>
+        {% for group in profile.outcome_groups %}
+        <section class="outcome-group" aria-labelledby="outcome-{{ group.slug }}">
+          <h4 id="outcome-{{ group.slug }}"><a href="{{ url('projects/' ~ group.slug ~ '/') }}">{{ group.title }} <span aria-hidden="true">↗</span></a></h4>
+          <p class="outcome-description">{{ group.description }}</p>
+          <dl class="outcomes-grid{% if group.slug == 'enterprise-learning' %} outcomes-grid--three{% endif %}">
+            {% for metric in group.metrics %}
+            <div class="outcome">
+              <dt>{{ metric.value }}</dt>
+              <dd>{{ metric.label }}</dd>
+            </div>
+            {% endfor %}
+          </dl>
+        </section>
+        {% endfor %}
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-heading">
+    <p class="eyebrow">Selected work</p>
+    <h2>Engineering in practice</h2>
+    <p class="lead compact">A selection of projects that show how I translate product needs, complex data and operational constraints into working systems.</p>
+  </div>
+  <div class="grid two">
+    {% for p in projects|selectattr('slug','in',profile.featured_project_slugs)|list %}{% set matched = namespace(career=none) %}{% for e in profile.experience %}{% if p.slug in e.project_slugs|default([]) %}{% set matched.career = e %}{% endif %}{% endfor %}{{ project_card(p,url,show_repo=p.slug=='community-compass',show_metadata=false,career=matched.career) }}{% endfor %}
+  </div>
+</section>
+
+<section class="two-column section" id="experience">
+  <article>
+    <p class="eyebrow">CAREER PATH</p>
+    <h2>Professional experience</h2>
+    <ol class="timeline">
+      {% for e in profile.experience %}
+      <li id="career-{{ e.id|default(loop.index) }}">
+        <span class="eyebrow">{{ e.period }}</span>
+        <h3>{{ e.role }}</h3>
+        <p class="organization">{{ e.organization }}</p>
+        <p>{{ e.summary }}</p>
+        {% set related = projects|selectattr('slug','in',e.project_slugs|default([]))|list %}
+        {% if related %}<p class="muted career-projects"><strong>Selected projects:</strong> {% for p in related %}<a href="{{ url('projects/' ~ p.slug ~ '/') }}">{{ p.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </article>
+  <article>
+    
+    <h3>Education</h3>
+    <ul class="list">{% for item in profile.education %}<li>{{ item }}</li>{% endfor %}</ul>
+    <h3>Current development focus</h3>
+    {{ tags(profile.learning) }}
+    <h3>Community and contribution</h3>
+    <ul class="list">
+      {% for item in profile.contributions %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+  </article>
+</section>
+{% endblock %}

@@ -1,0 +1,63 @@
+{
+  "slug": "order-management",
+  "title": "Order Management Dashboard",
+  "subtitle": "SAP-integrated customer self-service",
+  "category": "Enterprise integration",
+  "capabilities": [
+    "API integration",
+    "Software architecture",
+    "Product delivery"
+  ],
+  "skills": [
+    "PHP",
+    "Symfony",
+    "Doctrine ORM",
+    "OAuth2",
+    "SAP Integration",
+    "REST APIs",
+    "Twig",
+    "Bootstrap",
+    "PHPUnit"
+  ],
+  "client": "Nedspice",
+  "period": "2020–2025",
+  "summary": "A customer portal that translates enterprise sales data into accessible, customer-scoped order workflows.",
+  "outcomes": [
+    "Responsive portal workflows validated with simulated data (CV-reported).",
+    "Collaborative mapping of API data and business rules with client stakeholders."
+  ],
+  "workflow": [
+    [
+      "Customer portal",
+      "Authenticated customer requests"
+    ],
+    [
+      "Application layer",
+      "Customer-scoped filters and business rules"
+    ],
+    [
+      "API integration",
+      "OAuth2 and cached SAP responses"
+    ],
+    [
+      "Data normalization",
+      "Validated order / contract data"
+    ],
+    [
+      "Presentation",
+      "Orders, contracts, invoices and certificates"
+    ]
+  ],
+  "sections": {
+    "Business need": "Provide customers with accessible sales-document information without requiring them to work directly in SAP.",
+    "Contribution": "Collaborated on the SAP integration, designed workflows and validation logic with stakeholders, and developed responsive Symfony/Twig views.",
+    "Architecture & decisions": "Supplied source confirms PHP 8.3 and Symfony 7.1 dependencies, OAuth2 client, API and SAP service layers, normalization utilities and distinct order, contract, invoice and certificate controllers.",
+    "Trade-offs": "Simulated data helps validate the UI independently from backend availability; realistic fixtures must be maintained. Response caching can reduce latency but freshness and authorization boundaries require care.",
+    "Testing & evaluation": "PHPUnit configuration and dependencies exist. No client runtime or integration tests were performed; no measured latency or adoption figures were supplied.",
+    "Security & deployment": "Customer-scoped query design and OAuth2 integration are CV-reported. No actual SAP endpoints, credentials, data samples or proprietary implementation are disclosed.",
+    "Future considerations": "Consider contract tests against approved sandbox APIs and explicit freshness indicators for cached data."
+  },
+  "source": "Approved CV and supplied code inspection; high-level description only.",
+  "repo": null,
+  "demo": null
+}

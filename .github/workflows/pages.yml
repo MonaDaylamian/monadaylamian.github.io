@@ -1,0 +1,84 @@
+name: Refresh and publish
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: portfolio-publication
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write # only trusted main job persists validated generated data
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Validate source and offline build
+        run: python -m pytest -q
+      - name: Restore durable snapshot
+        run: |
+          set -euo pipefail
+          ref=$(git ls-remote origin refs/heads/generated-data)
+          if [ -n "$ref" ]; then
+            git fetch --no-tags origin refs/heads/generated-data
+            git show FETCH_HEAD:generated/snapshot.json > "$RUNNER_TEMP/snapshot.json"
+            python -c 'from portfolio.models import Snapshot; from pathlib import Path; import sys; Snapshot.model_validate_json(Path(sys.argv[1]).read_text())' "$RUNNER_TEMP/snapshot.json"
+            cp "$RUNNER_TEMP/snapshot.json" generated/snapshot.json
+            git rev-parse FETCH_HEAD > "$RUNNER_TEMP/snapshot-parent"
+          fi
+      - name: Refresh approved sources
+        run: python -m portfolio.pipeline
+      - name: Record actual CI quality result
+        run: python -c 'from portfolio.pipeline import atomic; from datetime import datetime,timezone; atomic("generated/quality.json", {"tests":"Passed", "provenance":"CI test suite completed successfully at "+datetime.now(timezone.utc).isoformat()})'
+      - name: Build and verify static artifact
+        run: |
+          python -m portfolio.build
+          python -m portfolio.verify --base "$(python -c 'import json;print(json.load(open("config/site.json"))["base_path"])')"
+      - name: Persist only validated snapshot
+        run: |
+          set -euo pipefail
+          python -c 'from portfolio.models import Snapshot; from pathlib import Path; Snapshot.model_validate_json(Path("generated/snapshot.json").read_text())'
+          export GIT_INDEX_FILE="$RUNNER_TEMP/snapshot-index"
+          git read-tree --empty
+          blob=$(git hash-object -w generated/snapshot.json)
+          git update-index --add --cacheinfo "100644,$blob,generated/snapshot.json"
+          tree=$(git write-tree)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -f "$RUNNER_TEMP/snapshot-parent" ]; then
+            parent=$(cat "$RUNNER_TEMP/snapshot-parent")
+            commit=$(git commit-tree "$tree" -p "$parent" -m 'Refresh validated public snapshot')
+          else
+            commit=$(git commit-tree "$tree" -m 'Initialize public snapshot')
+          fi
+          git push origin "$commit:refs/heads/generated-data"
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: dist
+          include-hidden-files: true
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+      actions: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy validated artifact
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

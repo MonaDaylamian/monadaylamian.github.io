@@ -1,0 +1,59 @@
+{
+  "slug": "school-information-lms",
+  "title": "LMS Platform",
+  "subtitle": "CRM-integrated LMS and school information workflows",
+  "category": "Enterprise applications",
+  "capabilities": [
+    "Software architecture",
+    "Data engineering",
+    "Data integration",
+    "Product delivery"
+  ],
+  "skills": [
+    "C# / .NET",
+    "ASP.NET",
+    "SQL Server",
+    "DotNetNuke (DNN)",
+    "CRM / ERP integration",
+    "AJAX",
+    "jQuery"
+  ],
+  "client": "Radman IT Development",
+  "period": "2004–2012",
+  "summary": "Led the development of a modular, role-based LMS and school information platform integrating CRM, legacy Windows applications and client ERP systems.",
+  "outcomes": [
+    "Centralized academic information, streamlined grade reporting and scheduling, and improved school-wide stakeholder communication."
+  ],
+  "workflow": [
+    [
+      "Source systems",
+      "Internal CRM, legacy Windows applications and client ERP"
+    ],
+    [
+      "Integration",
+      "Data exchange and scheduled migrations"
+    ],
+    [
+      "Data layer",
+      "Relational SQL Server data models"
+    ],
+    [
+      "Application",
+      "Modular, role-based school information and LMS workflows"
+    ],
+    [
+      "User experience",
+      "Academic information, grades, scheduling and communication"
+    ]
+  ],
+  "sections": {
+    "Business need": "Unify academic information held across multiple systems and make it accessible through a consistent school-wide platform.",
+    "Contribution": "Served as lead developer and technical product owner, translating business needs into technical requirements and owning application design, feature development and integrations.",
+    "Architecture & decisions": "A modular, role-based application integrated CRM, legacy Windows applications and client ERP systems. Relational data modelling and scheduled migrations supported the integrated information flow. Skills reflect the development environment described for this role.",
+    "Delivered value": "Centralized academic information, simplified grade reporting and scheduling, and supported communication across school stakeholders.",
+    "Security & evidence": "Role-based application access is described in the owner-provided history. Detailed production controls and test artifacts were not supplied."
+  },
+  "source": "Owner-provided professional history; conceptual workflow and employment period, not exact project dates. No client data or proprietary implementation included.",
+  "repo": null,
+  "demo": null
+}

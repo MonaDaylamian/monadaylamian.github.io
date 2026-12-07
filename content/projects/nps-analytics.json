@@ -1,0 +1,57 @@
+{
+  "slug": "nps-analytics",
+  "title": "NPS Monitoring Dashboard",
+  "subtitle": "Configurable enterprise analytics",
+  "category": "Data engineering",
+  "capabilities": [
+    "Data engineering",
+    "API integration",
+    "Product delivery"
+  ],
+  "skills": [
+    "PHP",
+    "MySQL",
+    "SAP Integration",
+    "REST APIs",
+    "ETL Pipeline",
+    "Relational Data Modelling",
+    "Hierarchical Analytics",
+    "Raygun Monitoring"
+  ],
+  "client": "PontMeyer",
+  "period": "2020–2025",
+  "summary": "Evolved an enterprise customer feedback platform, redesigning rigid product data structures, optimizing SAP synchronization and extending role-specific NPS analytics, hierarchical reporting and proactive system monitoring.",
+  "outcomes": [
+    "Integration success rate increased from 75% to approximately 92%; accelerated product data maintenance; contributed to adoption by two additional companies."
+  ],
+  "workflow": [
+    [
+      "SAP source",
+      "Enterprise data"
+    ],
+    [
+      "ETL & synchronization",
+      "Mapping and early failure detection"
+    ],
+    [
+      "Relational model",
+      "Configurable product hierarchies"
+    ],
+    [
+      "Analytics views",
+      "Interactive role-specific dashboards"
+    ]
+  ],
+  "sections": {
+    "Business need": "Make analytics useful across different product structures and role-specific reporting needs.",
+    "Contribution": "Refactored data models using usage analysis and customer feedback; optimized SAP ETL and proactive monitoring.",
+    "Architecture & decisions": "Conceptual data flow from the CV; no source archive for this project was provided.",
+    "Trade-offs": "Flexible hierarchy modelling supports changing product structures; validation and query complexity increase.",
+    "Testing & evaluation": "Project-reported monthly integration results: 9 of 12 successful runs before the improvements and 11 of 12 the following year. No original application test artifacts were supplied.",
+    "Security & deployment": "No implementation details or production environment are published.",
+    "Future considerations": "Review data contracts, hierarchy validation and monitoring coverage with stakeholders."
+  },
+  "source": "Project-owner account, supplied conceptual workflow and CV; no application source supplied.",
+  "repo": null,
+  "demo": null
+}

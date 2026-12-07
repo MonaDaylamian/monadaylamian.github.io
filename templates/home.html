@@ -1,0 +1,191 @@
+{% extends 'base.html' %}
+{% from 'components.html' import tags, project_card %}
+{% block main %}
+<link rel="stylesheet" href="{{ url('assets/workflow.css') }}">
+<link rel="stylesheet" href="{{ url('assets/home-refinement.css') }}?v=ea5bceccfb">
+<section class="hero hero-highlight">
+  <div>
+    <p class="eyebrow"><span class="dot"></span> SOFTWARE ENGINEERING / APPLIED AI ENGINEERING / TECHNICAL OWNERSHIP</p>
+    <h1>Solutions that turn complexity into value.</h1>
+    <div class="hero-intro-copy"><p class="lead">A senior software engineer with 10+ years of experience delivering enterprise B2B platforms, multi-tenant SaaS applications, data integrations and applied AI solutions.</p>
+    <p class="lead">My approach combines hands-on software engineering, data integration, workflow automation and technical ownership. I apply the same engineering principles to LLM-powered workflows, with a focus on reliability, privacy and measurable business outcomes.</p></div>
+    <div class="actions">
+      <a class="button primary" href="{{ url('projects/') }}">Explore my work <span aria-hidden="true">→</span></a>
+      <a class="button" href="https://github.com/MonaDaylamian/Platform-Compass">GitHub ↗</a>
+      <a class="button" href="{{ site.linkedin }}">LinkedIn ↗</a>
+      <a class="text-link" href="{{ url('contact/') }}">Contact me →</a>
+    </div>
+  </div>
+  <aside class="hero-panel expertise-panel">
+    <p class="eyebrow">EXPERTISE</p>
+    <article class="mini-card">
+      <h2>Applied AI &amp; Intelligent Systems</h2>
+      <p>LLM-powered applications, hybrid AI orchestration, intelligent workflow automation, AI evaluation and reliable, privacy-aware solution design.</p>
+    </article>
+    <article class="mini-card">
+      <h2>Software Engineering &amp; Architecture</h2>
+      <p>Enterprise platforms, scalable SaaS applications, maintainable software architecture and reusable services, role-aware applications and automated delivery.</p>
+    </article>
+    <article class="mini-card">
+      <h2>Data Engineering &amp; Integration</h2>
+      <p>Data modeling, ETL pipelines, enterprise integrations and validated data flows.</p>
+    </article>
+    <article class="mini-card">
+      <h2>Product Thinking &amp; Technical Ownership</h2>
+      <p>End-to-end ownership from concept to delivery, translating business needs into impactful solutions, driving technical decisions, aligning stakeholders, and proactively identifying and mitigating risks.</p>
+    </article>
+  </aside>
+</section>
+
+<section class="section workflow-section" aria-labelledby="workflow-heading">
+  <div class="section-heading">
+    <p class="eyebrow">HOW I BUILD SOLUTIONS</p>
+    <h2 id="workflow-heading">Engineering that connects business context, architecture and controlled AI execution.</h2>
+    <p class="lead compact">This reflects how I typically work: start from the real need, shape the architecture and data boundaries, combine deterministic logic with applied AI where appropriate, and validate the result before it reaches users.</p>
+  </div>
+  <div class="workflow-shell">
+    <!-- portfolio-workflow-layout-v2:start -->
+    <div class="workflow-viewport" role="region" aria-label="Engineering workflow diagram; scroll horizontally on narrow screens" tabindex="0">
+      <svg class="workflow-diagram lifecycle-diagram" viewBox="0 0 880 800" role="img" aria-labelledby="workflow-title workflow-desc">
+  <title id="workflow-title">Continuous engineering and product lifecycle</title>
+  <desc id="workflow-desc">Business needs lead to architecture, deterministic and applied AI workflows, delivered business value and ongoing product maintenance and enhancement. Product metrics, usage and customer feedback inform the next iteration.</desc>
+  <defs>
+    <marker id="arrow-end" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 5 L0 10Z"/></marker>
+    <linearGradient id="det-grad"><stop offset="0" stop-color="#249d9d" stop-opacity=".15"/><stop offset="1" stop-color="#249d9d" stop-opacity=".04"/></linearGradient>
+    <linearGradient id="ai-grad"><stop offset="0" stop-color="#a86cc1" stop-opacity=".15"/><stop offset="1" stop-color="#a86cc1" stop-opacity=".04"/></linearGradient>
+  </defs>
+  <g class="node core">
+    <rect x="270" y="22" width="380" height="92" rx="16"/>
+    <text x="460" y="49" text-anchor="middle" class="node-title">Business needs</text>
+    <text x="460" y="73" text-anchor="middle" class="node-sub">Discovery · Stakeholder alignment</text>
+    <text x="460" y="94" text-anchor="middle" class="node-sub">Problem framing</text>
+  </g>
+  <path class="flow-track vertical" d="M460 114 V149" marker-end="url(#arrow-end)"/>
+  <g class="node core">
+    <rect x="232" y="155" width="456" height="108" rx="16"/>
+    <text x="460" y="186" text-anchor="middle" class="node-title">Software architecture &amp; data boundaries</text>
+    <text x="460" y="211" text-anchor="middle" class="node-sub">System design · Integrations</text>
+    <text x="460" y="233" text-anchor="middle" class="node-sub">Ownership decisions</text>
+  </g>
+  <path class="flow-track junction" d="M460 263 V288"/>
+  <path class="flow-track det branch" d="M460 288 H262 V316" marker-end="url(#arrow-end)"/>
+  <path class="flow-track ai branch" d="M460 288 H658 V316" marker-end="url(#arrow-end)"/>
+  <g class="node branch det-node">
+    <rect x="92" y="322" width="340" height="158" rx="16"/>
+    <text x="262" y="349" text-anchor="middle" class="node-title">Deterministic workflows</text>
+    <text x="262" y="375" text-anchor="middle" class="node-sub">Rules · ETL</text>
+    <text x="262" y="396" text-anchor="middle" class="node-sub">Workflow automation</text>
+    <text x="262" y="417" text-anchor="middle" class="node-sub">Integration logic</text>
+    <text x="262" y="443" text-anchor="middle" class="node-note">Where predictability, control and</text>
+    <text x="262" y="462" text-anchor="middle" class="node-note">operational reliability matter most</text>
+  </g>
+  <g class="node branch ai-node">
+    <rect x="488" y="322" width="340" height="158" rx="16"/>
+    <text x="658" y="349" text-anchor="middle" class="node-title">Applied AI execution</text>
+    <text x="658" y="375" text-anchor="middle" class="node-sub">LLMs</text>
+    <text x="658" y="396" text-anchor="middle" class="node-sub">Structured outputs</text>
+    <text x="658" y="417" text-anchor="middle" class="node-sub">Evidence-grounded extraction</text>
+    <text x="658" y="443" text-anchor="middle" class="node-note">Intelligence where it adds value,</text>
+    <text x="658" y="462" text-anchor="middle" class="node-note">with explicit boundaries and checks</text>
+  </g>
+  <path class="flow-track det junction" d="M262 480 V505 H460"/>
+  <path class="flow-track ai junction" d="M658 480 V505 H460"/>
+  <path class="flow-track vertical" d="M460 505 V530" marker-end="url(#arrow-end)"/>
+  <g class="node core result delivered-node">
+    <rect x="232" y="536" width="456" height="75" rx="16"/>
+    <text x="460" y="563" text-anchor="middle" class="node-title">Delivered business value</text>
+    <text x="460" y="586" text-anchor="middle" class="node-sub">Validation · Privacy · Reliability</text>
+  </g>
+  <path class="flow-track vertical" d="M460 611 V642" marker-end="url(#arrow-end)"/>
+  <g class="node core maint-node">
+    <rect x="200" y="648" width="520" height="126" rx="16"/>
+    <text x="460" y="675" text-anchor="middle" class="node-title">Product maintenance &amp; enhancement</text>
+    <text x="460" y="698" text-anchor="middle" class="node-sub">Product metrics</text>
+    <text x="460" y="719" text-anchor="middle" class="node-sub">System usage monitoring</text>
+    <text x="460" y="740" text-anchor="middle" class="node-sub">Customer feedback &amp; reviews</text>
+    <text x="460" y="761" text-anchor="middle" class="node-note">Observe, learn and inform the next iteration</text>
+  </g>
+  <path class="flow-track loop" d="M200 711 H38 V68 H264" marker-end="url(#arrow-end)"/>
+</svg>
+    </div>
+    <!-- portfolio-workflow-layout-v2:end -->
+
+    <div class="workflow-legend">
+      <article class="outcomes-panel product-outcomes" aria-labelledby="outcomes-heading">
+        <p class="eyebrow">Delivered value</p>
+        <h3 id="outcomes-heading">Results in numbers</h3>
+        {% for group in profile.outcome_groups %}
+        <section class="outcome-group" aria-labelledby="outcome-{{ group.slug }}">
+          <h4 id="outcome-{{ group.slug }}"><a href="{{ url('projects/' ~ group.slug ~ '/') }}">{{ group.title }} <span aria-hidden="true">↗</span></a></h4>
+          <p class="outcome-description">{{ group.description }}</p>
+          <dl class="outcomes-grid{% if group.slug == 'enterprise-learning' %} outcomes-grid--three{% endif %}">
+            {% for metric in group.metrics %}
+            <div class="outcome">
+              <dt>{{ metric.value }}</dt>
+              <dd>{{ metric.label }}</dd>
+            </div>
+            {% endfor %}
+          </dl>
+        </section>
+        {% endfor %}
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-heading">
+    <p class="eyebrow">Selected work</p>
+    <h2>Engineering in practice</h2>
+    <p class="lead compact">A selection of projects that show how I translate product needs, complex data and operational constraints into working systems.</p>
+  </div>
+  {% set product_workflows = {
+    'community-compass': ['Multi-source Data Ingestion', 'Hybrid Deterministic–LLM Orchestration', 'Evidence-based Insights'],
+    'enterprise-learning': ['Multi-tenant Configuration', 'ETL & Rule-based Assignment', 'Learning Lifecycle Orchestration', 'Performance Analytics & Reporting'],
+    'order-management': ['SAP Integration & ETL', 'Data Processing & Business Logic', 'Customer Self-Service'],
+    'nps-analytics': ['Data Integration & ETL', 'Multidimensional Analytics', 'Hierarchical & Interactive Reporting']
+  } %}
+  <div class="grid two">
+    {% for p in projects|selectattr('slug','in',profile.featured_project_slugs)|list %}{% set matched = namespace(career=none) %}{% for e in profile.experience %}{% if p.slug in e.project_slugs|default([]) %}{% set matched.career = e %}{% endif %}{% endfor %}{{ project_card(p,url,show_repo=p.slug=='community-compass',show_metadata=false,career=matched.career,workflow=product_workflows.get(p.slug, [])) }}{% endfor %}
+  </div>
+</section>
+
+<section class="two-column section" id="experience">
+  <article>
+    <p class="eyebrow">CAREER PATH</p>
+    <h2>Professional experience</h2>
+    <ol class="timeline">
+      {% for e in profile.experience %}
+      <li id="career-{{ e.id|default(loop.index) }}">
+        <span class="eyebrow">{{ e.period }}</span>
+        <h3>{{ e.role }}</h3>
+        <p class="organization">{{ e.organization }}</p>
+        <p>{{ e.summary }}</p>
+        {% set related = projects|selectattr('slug','in',e.project_slugs|default([]))|list %}
+        {% if related %}<p class="muted career-projects"><strong><span class="selected-project-sign" aria-hidden="true">↗</span> Selected projects:</strong> {% for p in related %}{% if p.has_case_study|default(true) %}<a href="{{ url('projects/' ~ p.slug ~ '/') }}">{{ p.title }} <span class="selected-project-sign" aria-hidden="true">↗</span></a>{% else %}{{ p.title }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </article>
+  <article>
+    
+    <h3>Education</h3>
+    <ul class="list">{% for item in profile.education %}<li>{{ item }}</li>{% endfor %}</ul>
+    
+    <h3>Community and contribution</h3>
+    <ul class="list">
+      {% for item in profile.contributions %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+    <!-- portfolio-technical-expertise-v1:start -->
+    <section class="section" aria-labelledby="technical-expertise-heading">
+      <p class="eyebrow">TECHNICAL EXPERTISE</p>
+      <h3 id="technical-expertise-heading">Established skills and current focus</h3>
+      <h4>Established engineering expertise</h4>
+      <ul class="tags" aria-label="Skills and technologies"><li>Software architecture</li><li>Enterprise SaaS</li><li>Relational databases</li><li>ETL</li><li>REST APIs</li><li>Workflow automation</li><li>Technical product ownership</li></ul>
+      <h4>Hands-on applied AI experience</h4>
+      <ul class="tags" aria-label="Skills and technologies"><li>Python</li><li>LLM APIs</li><li>Structured outputs</li><li>Hybrid orchestration</li><li>Evidence traceability</li><li>Privacy-aware AI</li></ul>
+    </section>
+    <!-- portfolio-technical-expertise-v1:end -->
+  </article>
+</section>
+{% endblock %}

@@ -1,0 +1,68 @@
+{
+  "slug": "enterprise-learning",
+  "title": "Enterprise Onboarding E-Learning SaaS",
+  "subtitle": "End-to-end product & technical ownership",
+  "category": "Enterprise SaaS",
+  "capabilities": [
+    "Software architecture",
+    "Workflow automation",
+    "Product delivery"
+  ],
+  "skills": [
+    "PHP",
+    "Symfony",
+    "Doctrine ORM",
+    "MySQL",
+    "Twig",
+    "JavaScript",
+    "ETL Pipeline",
+    "Symfony Messenger",
+    "PHPUnit",
+    "Multi-tenant Architecture",
+    "Bootstrap",
+    "Workflow Automation",
+    "Bitbucket CI/CD",
+    "Automated Tests"
+  ],
+  "client": "Hema · Menken Orlando · Leduc Fine Food",
+  "period": "2020–2025",
+  "summary": "A multi-tenant enterprise platform automating employee onboarding and continuous learning, from validated employee imports and department-specific roadmaps to interactive assessments, certification, knowledge renewal and performance analytics.",
+  "outcomes": [
+    "3,000+ users · 15,000+ trainings completed in the first two years; training administration reduced from two months to under one week.",
+    "Training completion rose from 35% to 60%; engagement increased by 10%; contributed to a 40% improvement in customer renewal rates."
+  ],
+  "workflow": [
+    [
+      "Administrator",
+      "Import users and configure training"
+    ],
+    [
+      "Validation & ETL",
+      "Normalize and validate onboarding data"
+    ],
+    [
+      "Application services",
+      "Tenant-aware users, classrooms and training"
+    ],
+    [
+      "Learning experience",
+      "Role-specific content, progress and completion"
+    ],
+    [
+      "Reporting & notifications",
+      "KPI views and asynchronous communication"
+    ]
+  ],
+  "sections": {
+    "Business need": "Deliver consistent training across multiple companies, reduce manual administration and give learners and administrators relevant progress views.",
+    "Contribution": "Designed reusable services, tenant-aware data access, multilingual training and configurable workflows. Automated onboarding, notification and learning reporting.",
+    "Architecture & decisions": "Source inspection confirms Symfony 5.4, Doctrine ORM, dedicated user import, training progress, reporting and authorization services, Wizaplace ETL and Messenger dependencies. A layered structure separates controllers, service logic and persistence.",
+    "Trade-offs": "Reusable tenant-aware services reduce duplication but require strict authorization and regression testing. Asynchronous delivery decouples communication from interactive operations but requires worker operation and failure handling.",
+    "Testing & evaluation": "PHPUnit and test configuration are present in the supplied archive. No client tests were executed in this portfolio build. Outcome metrics are CV-reported, not independently audited.",
+    "Security & deployment": "Role-based and tenant-aware access are described in the CV; source includes security configuration and deployment scripts. Production configuration and code are confidential and not distributed.",
+    "Future considerations": "Evaluate framework lifecycle upgrades, stronger tenant-isolation regression tests and queue observability as appropriate to the existing system."
+  },
+  "source": "Approved CV and supplied code inspection; high-level description only.",
+  "repo": null,
+  "demo": null
+}

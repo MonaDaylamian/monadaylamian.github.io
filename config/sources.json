@@ -1,0 +1,1 @@
+{"news":[{"id":"arxiv","url":"https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.DB+OR+cat%3Acs.SE+OR+cat%3Acs.DC+OR+cat%3Acs.CR&sortBy=submittedDate&sortOrder=descending&max_results=60","enabled":true}],"repositories":["MonaDaylamian/Platform-Compass"],"retention_days":45,"max_news":120,"stale_hours":72}

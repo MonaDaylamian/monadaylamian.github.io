@@ -1,0 +1,57 @@
+{
+  "slug": "disc-ppa-reporting",
+  "title": "DISC/PPA Assessment Reporting",
+  "subtitle": "Deterministic HR assessment workflows",
+  "category": "Workflow automation",
+  "capabilities": [
+    "Workflow automation",
+    "Data engineering",
+    "Data integration",
+    "Product delivery"
+  ],
+  "skills": [
+    "Excel data modelling",
+    "Thomas International",
+    "Deterministic logic",
+    "Data validation",
+    "Workflow automation"
+  ],
+  "client": "UVECO",
+  "period": "2012–2014",
+  "summary": "Optimized DISC-based assessment reporting, transforming assessment data into reliable, tailored reports for employees and management.",
+  "outcomes": [
+    "Improved reporting accuracy, reliability and operational efficiency by resolving hidden data inconsistencies and invalid assessment patterns."
+  ],
+  "workflow": [
+    [
+      "Assessment inputs",
+      "Thomas International DISC/PPA assessment services"
+    ],
+    [
+      "Data modelling",
+      "Excel-based assessment data structures"
+    ],
+    [
+      "Validation",
+      "Detect inconsistencies and invalid assessment patterns"
+    ],
+    [
+      "Deterministic reporting",
+      "Client-specific rules within a standardized workflow"
+    ],
+    [
+      "Report distribution",
+      "Role-based delivery to employees and management"
+    ]
+  ],
+  "sections": {
+    "Business need": "Provide corporate clients with accurate, consistent and tailored assessment reports while reducing manual reporting effort.",
+    "Contribution": "Designed and evolved automated reporting workflows, resolved data inconsistencies and collaborated with corporate clients to refine reporting requirements.",
+    "Architecture & decisions": "Integrated Thomas International assessment services with Excel-based data models, deterministic report-generation logic, workflow validation and exception handling. Kept client-specific logic within a standardized reporting workflow.",
+    "Quality & security": "Validation and exception handling supported reporting accuracy; secure, role-based distribution controlled access to reports.",
+    "Delivered value": "Improved reporting accuracy, reliability, operational efficiency and service delivery. No quantified improvement was supplied."
+  },
+  "source": "Owner-provided professional history. Conceptual workflow; no proprietary assessment records, source code or numerical baseline included.",
+  "repo": null,
+  "demo": null
+}

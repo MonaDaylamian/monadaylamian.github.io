@@ -1,0 +1,61 @@
+{
+  "slug": "community-compass",
+  "title": "Community Compass",
+  "subtitle": "Privacy-aware community intelligence",
+  "category": "Applied AI",
+  "capabilities": [
+    "AI orchestration",
+    "Data engineering",
+    "Product delivery"
+  ],
+  "skills": [
+    "Python",
+    "Pandas",
+    "OpenAI Responses API",
+    "JSON Schema",
+    "pytest",
+    "Streamlit",
+    "Power BI"
+  ],
+  "client": "Rotterdam Women in Tech",
+  "period": "2026 – Present",
+  "summary": "Turn fragmented community conversations and engagement data into evidence-grounded insights for decision-making.",
+  "outcomes": [
+    "3,500+ combined platform memberships represented (CV-reported; not unique members).",
+    "Private reporting and a separate synthetic public demonstration."
+  ],
+  "workflow": [
+    [
+      "Platform inputs",
+      "Authorized conversation and engagement sources"
+    ],
+    [
+      "Deterministic processing",
+      "Parse, reconstruct and prepare context"
+    ],
+    [
+      "LLM extraction",
+      "Structured semantic signals"
+    ],
+    [
+      "Validation & review",
+      "Taxonomy, evidence references, human review"
+    ],
+    [
+      "Presentation",
+      "Private insights / isolated synthetic demo"
+    ]
+  ],
+  "sections": {
+    "Business need": "Community leadership needs to understand engagement, member needs and emerging opportunities across fragmented WhatsApp, LinkedIn and Meetup information.",
+    "Contribution": "Architected, developed and deployed the platform; designed hybrid deterministic–LLM processing, source traceability, anonymization and human-reviewed report release.",
+    "Architecture & decisions": "Use deterministic parsing, statistics and conversation reconstruction before LLM extraction. Structured outputs and taxonomy checks constrain model behavior; evidence references support verification. Keep presentation separate from processing.",
+    "Trade-offs": "A hybrid workflow is more controllable than sending raw conversations to an unconstrained model, but requires schema maintenance and review. Streamlit supports Python-native analytics; GitHub Pages cannot execute this application.",
+    "Testing & evaluation": "Source inspection confirms dedicated tests for parsing, reconstruction, signal validation, extraction, evaluation and dashboard boundaries. The CV reports tracking classification accuracy, confidence, tokens, latency and failures. No numeric evaluation results are published here.",
+    "Security & deployment": "The public Platform Compass repository describes an allowlisted, synthetic-only demo. Private production access and review are separate. No community records, private repository links or proprietary code are included here.",
+    "Future considerations": "Continue improving evidence quality, evaluation coverage and monitoring without weakening synthetic-data isolation."
+  },
+  "source": "Public repository and approved CV; conceptual architecture, not a copy of private implementation.",
+  "repo": "https://github.com/MonaDaylamian/Platform-Compass",
+  "demo": "https://platform-compass.streamlit.app/"
+}

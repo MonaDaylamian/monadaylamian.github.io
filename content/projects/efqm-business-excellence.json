@@ -1,0 +1,52 @@
+{
+  "slug": "efqm-business-excellence",
+  "title": "EFQM Business Excellence Platform",
+  "subtitle": "Digital organizational assessment management",
+  "category": "Workflow automation",
+  "capabilities": [
+    "Software architecture",
+    "Workflow automation",
+    "Product delivery"
+  ],
+  "skills": [
+    "C# / .NET",
+    "ASP.NET",
+    "SQL Server",
+    "DotNetNuke (DNN)",
+    "Workflow modelling"
+  ],
+  "client": "Radman IT Development",
+  "period": "2004–2012",
+  "summary": "Designed and developed an EFQM-based platform that digitized organizational assessments and enabled remote evaluations nationwide.",
+  "outcomes": [
+    "Replaced time-consuming, error-prone manual assessments with digital workflows, improving assessment efficiency, accuracy and consistency."
+  ],
+  "workflow": [
+    [
+      "Assessment framework",
+      "EFQM-based evaluation requirements"
+    ],
+    [
+      "Digital workflows",
+      "Replace manual organizational assessment processes"
+    ],
+    [
+      "Remote evaluation",
+      "Support assessments across locations nationwide"
+    ],
+    [
+      "Assessment outputs",
+      "Consistent digital evaluation results"
+    ]
+  ],
+  "sections": {
+    "Business need": "Reduce the effort and errors associated with manual organizational evaluations and support remote assessment across locations.",
+    "Contribution": "Led the end-to-end design and development of the EFQM-based Business Excellence Management Platform.",
+    "Architecture & decisions": "Translated EFQM assessment requirements into digital evaluation workflows. The technology badges reflect the development environment described for this employment period; detailed implementation artifacts were not supplied.",
+    "Delivered value": "Enabled remote evaluations nationwide and improved assessment efficiency, accuracy and consistency without asserting an unsupported numerical improvement.",
+    "Evidence & boundaries": "The workflow is a conceptual representation of the supplied professional history; internal evaluation records and proprietary source code are not published."
+  },
+  "source": "Owner-provided professional history; conceptual workflow and employment period, not exact project dates.",
+  "repo": null,
+  "demo": null
+}
