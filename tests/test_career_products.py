@@ -14,7 +14,7 @@ def test_early_career_products_and_outcomes(tmp_path,preset,base):
     verify(out,base)
     profile=json.loads((ROOT/'content/profile.json').read_text(encoding='utf-8'))
     careers={e['id']:e for e in profile['experience']}
-    assert careers['uveco']['period']=='2012–2014'
+    assert careers['uveco']['period']=='2012–2018'
     assert careers['radman']['period']=='2004–2012'
     assert set(careers['uveco']['project_slugs']) >= {'disc-ppa-reporting'}
     assert set(careers['radman']['project_slugs']) >= {'school-information-lms','efqm-business-excellence'}
