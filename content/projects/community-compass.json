@@ -15,7 +15,8 @@
     "JSON Schema",
     "pytest",
     "Streamlit",
-    "Power BI"
+    "Power BI",
+    "Technical Ownership"
   ],
   "client": "Rotterdam Women in Tech",
   "period": "2026 – Present",
@@ -57,5 +58,6 @@
   },
   "source": "Public repository and approved CV; conceptual architecture, not a copy of private implementation.",
   "repo": "https://github.com/MonaDaylamian/Platform-Compass",
-  "demo": "https://platform-compass.streamlit.app/"
+  "demo": "https://platform-compass.streamlit.app/",
+  "card_summary": "A community intelligence platform that transforms fragmented conversations and engagement data into evidence-grounded insights for community decision-making."
 }

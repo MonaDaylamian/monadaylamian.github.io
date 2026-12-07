@@ -2,10 +2,10 @@
   "slug": "enterprise-learning",
   "title": "Enterprise Onboarding E-Learning SaaS",
   "subtitle": "End-to-end product & technical ownership",
-  "category": "Enterprise SaaS",
+  "category": "SaaS Platform",
   "capabilities": [
     "Software architecture",
-    "Workflow automation",
+    "Workflow Automation",
     "Product delivery"
   ],
   "skills": [
@@ -22,7 +22,8 @@
     "Bootstrap",
     "Workflow Automation",
     "Bitbucket CI/CD",
-    "Automated Tests"
+    "Automated Tests",
+    "Technical Ownership"
   ],
   "client": "Hema · Menken Orlando · Leduc Fine Food",
   "period": "2020–2025",
@@ -64,5 +65,6 @@
   },
   "source": "Approved CV and supplied code inspection; high-level description only.",
   "repo": null,
-  "demo": null
+  "demo": null,
+  "card_summary": "A multi-tenant enterprise learning platform that automates employee onboarding and continuous learning, from validated employee imports and personalized roadmaps to assessments, certification, knowledge renewal and performance analytics."
 }

@@ -2,11 +2,11 @@
   "slug": "school-information-lms",
   "title": "LMS Platform",
   "subtitle": "CRM-integrated LMS and school information workflows",
-  "category": "Enterprise applications",
+  "category": "Enterprise Integration",
   "capabilities": [
     "Software architecture",
     "Data engineering",
-    "Data integration",
+    "Integration",
     "Product delivery"
   ],
   "skills": [
@@ -16,7 +16,8 @@
     "DotNetNuke (DNN)",
     "CRM / ERP integration",
     "AJAX",
-    "jQuery"
+    "jQuery",
+    "Technical Ownership"
   ],
   "client": "Radman IT Development",
   "period": "2004–2012",

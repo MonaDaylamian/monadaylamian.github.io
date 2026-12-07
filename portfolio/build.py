@@ -27,6 +27,7 @@ class Project(BaseModel):
     client:str
     period:str
     summary:str
+    card_summary:str|None=None
     outcomes:list[str]
     workflow:list[tuple[str,str]]
     sections:dict[str,str]
@@ -131,7 +132,7 @@ def build(out=ROOT/'dist', *, preset=None, base=None, snapshot_path=ROOT/'genera
         if path!='404.html': urls.append(canonical)
     page('','home.html','Home',profile['intro'])
     def values(items,field,multi=False): return sorted({v for item in items for v in (getattr(item,field) if multi else [getattr(item,field)])})
-    page('projects/','projects.html','Projects','Engineering case studies',fields=[('category','Category',values(projects,'category')),('technology','Technology',values(projects,'skills',True)),('capability','Capability',values(projects,'capabilities',True))],index_projects=sorted(projects,key=project_period_key,reverse=True))
+    page('projects/','projects.html','Projects','Engineering case studies',fields=[('category','Category',sorted(set(values(projects,'category')) | ({'Technical Ownership'} if any('Technical Ownership' in p.skills for p in projects) else set()))),('technology','Technology',[v for v in values(projects,'skills',True) if v != 'Technical Ownership']),('capability','Capability',values(projects,'capabilities',True))],index_projects=sorted(projects,key=project_period_key,reverse=True))
     for p in projects:
         if p.has_case_study: page('projects/'+p.slug+'/','project.html',p.title,p.summary,active='projects/',p=p)
 

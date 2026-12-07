@@ -8,8 +8,9 @@ def test_nps_refinement(tmp_path,preset,base):
     verify(out,base)
     home=(out/'index.html').read_text()
     page=(out/'projects/nps-analytics/index.html').read_text()
+    assert 'An enterprise customer feedback platform evolved to support' in home
+    assert 'Evolved an enterprise customer feedback platform' in page
     for html in (home,page):
-        assert 'Evolved an enterprise customer feedback platform' in html
         assert '75% → 92%' in html
         assert '+20%' not in html
     section=page.split('class="nps-metrics"',1)[1].split('</div>',1)[0]

@@ -2,19 +2,18 @@
   "slug": "disc-ppa-reporting",
   "title": "DISC/PPA Assessment Reporting",
   "subtitle": "Deterministic HR assessment workflows",
-  "category": "Workflow automation",
+  "category": "Workflow Automation",
   "capabilities": [
-    "Workflow automation",
+    "Workflow Automation",
     "Data engineering",
-    "Data integration",
+    "Integration",
     "Product delivery"
   ],
   "skills": [
     "Excel data modelling",
-    "Thomas International",
     "Deterministic logic",
     "Data validation",
-    "Workflow automation"
+    "Workflow Automation"
   ],
   "client": "UVECO",
   "period": "2012–2014",

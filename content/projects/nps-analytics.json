@@ -2,10 +2,10 @@
   "slug": "nps-analytics",
   "title": "NPS Monitoring Dashboard",
   "subtitle": "Configurable enterprise analytics",
-  "category": "Data engineering",
+  "category": "Enterprise Integration",
   "capabilities": [
     "Data engineering",
-    "API integration",
+    "Integration",
     "Product delivery"
   ],
   "skills": [
@@ -16,7 +16,8 @@
     "ETL Pipeline",
     "Relational Data Modelling",
     "Hierarchical Analytics",
-    "Raygun Monitoring"
+    "Raygun Monitoring",
+    "Technical Ownership"
   ],
   "client": "PontMeyer",
   "period": "2020–2025",
@@ -53,5 +54,6 @@
   },
   "source": "Project-owner account, supplied conceptual workflow and CV; no application source supplied.",
   "repo": null,
-  "demo": null
+  "demo": null,
+  "card_summary": "An enterprise customer feedback platform evolved to support flexible product hierarchies, reliable SAP synchronization, role-specific NPS analytics, hierarchical reporting and proactive system monitoring."
 }

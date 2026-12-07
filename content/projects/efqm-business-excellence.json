@@ -2,10 +2,10 @@
   "slug": "efqm-business-excellence",
   "title": "EFQM Business Excellence Platform",
   "subtitle": "Digital organizational assessment management",
-  "category": "Workflow automation",
+  "category": "Workflow Automation",
   "capabilities": [
     "Software architecture",
-    "Workflow automation",
+    "Workflow Automation",
     "Product delivery"
   ],
   "skills": [
@@ -13,7 +13,8 @@
     "ASP.NET",
     "SQL Server",
     "DotNetNuke (DNN)",
-    "Workflow modelling"
+    "Workflow Automation",
+    "Technical Ownership"
   ],
   "client": "Radman IT Development",
   "period": "2004–2012",
