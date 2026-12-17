@@ -1,6 +1,546 @@
 {
   "news": [
     {
+      "id": "9069eb158a852fcbe741",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "url": "https://arxiv.org/abs/2612.27231",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:59:56Z",
+      "excerpt": ""
+    },
+    {
+      "id": "d253ee2a04b3857e5453",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "url": "https://arxiv.org/abs/2612.27227",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:59:34Z",
+      "excerpt": ""
+    },
+    {
+      "id": "464d480e66a492f68d3f",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.27226",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:59:31Z",
+      "excerpt": ""
+    },
+    {
+      "id": "04068e397083b62b0636",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "url": "https://arxiv.org/abs/2612.27220",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T18:59:00Z",
+      "excerpt": ""
+    },
+    {
+      "id": "8da2d8946f0cbab113e2",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "url": "https://arxiv.org/abs/2612.27215",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T18:58:10Z",
+      "excerpt": ""
+    },
+    {
+      "id": "2620492edbecfd19fa9f",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "url": "https://arxiv.org/abs/2612.27214",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T18:58:06Z",
+      "excerpt": ""
+    },
+    {
+      "id": "e1ceb716268762a09143",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "url": "https://arxiv.org/abs/2612.27211",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:56:23Z",
+      "excerpt": ""
+    },
+    {
+      "id": "9ef7f147cd3d66519cc8",
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "url": "https://arxiv.org/abs/2612.27198",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T18:53:39Z",
+      "excerpt": ""
+    },
+    {
+      "id": "6921610de20d957fad92",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "url": "https://arxiv.org/abs/2612.27189",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:51:33Z",
+      "excerpt": ""
+    },
+    {
+      "id": "9b105b067709e29b1b97",
+      "title": "The Synchronic Web: Version 2",
+      "url": "https://arxiv.org/abs/2612.27152",
+      "category": "Security",
+      "source": "arXiv",
+      "published": "2026-12-16T18:35:34Z",
+      "excerpt": ""
+    },
+    {
+      "id": "05d9044c77686510fdc5",
+      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+      "url": "https://arxiv.org/abs/2612.27149",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T18:34:52Z",
+      "excerpt": ""
+    },
+    {
+      "id": "d4dacadf2c72eaa2fde2",
+      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+      "url": "https://arxiv.org/abs/2612.27143",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:31:25Z",
+      "excerpt": ""
+    },
+    {
+      "id": "f470a08c8a5f063278b3",
+      "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+      "url": "https://arxiv.org/abs/2612.27116",
+      "category": "Security",
+      "source": "arXiv",
+      "published": "2026-12-16T18:20:58Z",
+      "excerpt": ""
+    },
+    {
+      "id": "028d3da54fa049627cec",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "url": "https://arxiv.org/abs/2612.27115",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:20:35Z",
+      "excerpt": ""
+    },
+    {
+      "id": "03d9f7f69d69400a53bd",
+      "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+      "url": "https://arxiv.org/abs/2612.27114",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:20:30Z",
+      "excerpt": ""
+    },
+    {
+      "id": "6734be6e592fc5f7a3c6",
+      "title": "Feature Selection for Trajectory Inference",
+      "url": "https://arxiv.org/abs/2612.27113",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T18:19:47Z",
+      "excerpt": ""
+    },
+    {
+      "id": "7519577be97eb8da8dfb",
+      "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+      "url": "https://arxiv.org/abs/2612.27110",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T18:16:10Z",
+      "excerpt": ""
+    },
+    {
+      "id": "1007761f3b675f9f742f",
+      "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+      "url": "https://arxiv.org/abs/2612.27099",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:10:43Z",
+      "excerpt": ""
+    },
+    {
+      "id": "e98c67b06dfa89071525",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech",
+      "url": "https://arxiv.org/abs/2612.27098",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T18:10:35Z",
+      "excerpt": ""
+    },
+    {
+      "id": "7e550339402d18388282",
+      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "url": "https://arxiv.org/abs/2612.27096",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:10:16Z",
+      "excerpt": ""
+    },
+    {
+      "id": "3ba0feda919de36694f7",
+      "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
+      "url": "https://arxiv.org/abs/2612.27093",
+      "category": "Security",
+      "source": "arXiv",
+      "published": "2026-12-16T18:08:02Z",
+      "excerpt": ""
+    },
+    {
+      "id": "88a6fb351caec5e5f76c",
+      "title": "Exploring Natural Language Interfaces for Storage Systems",
+      "url": "https://arxiv.org/abs/2612.27088",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:05:59Z",
+      "excerpt": ""
+    },
+    {
+      "id": "3bfed99799caea99126e",
+      "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+      "url": "https://arxiv.org/abs/2612.27086",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:05:17Z",
+      "excerpt": ""
+    },
+    {
+      "id": "e30626bac1ac4cfc9eda",
+      "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+      "url": "https://arxiv.org/abs/2612.27085",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:04:13Z",
+      "excerpt": ""
+    },
+    {
+      "id": "c16748966d52cc34cb03",
+      "title": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+      "url": "https://arxiv.org/abs/2612.27082",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:03:34Z",
+      "excerpt": ""
+    },
+    {
+      "id": "757b27e2f89fc6e20d81",
+      "title": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
+      "url": "https://arxiv.org/abs/2612.27078",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:00:57Z",
+      "excerpt": ""
+    },
+    {
+      "id": "7b1a0d4c3879a2962474",
+      "title": "Are we aligned yet?",
+      "url": "https://arxiv.org/abs/2612.27075",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T18:00:29Z",
+      "excerpt": ""
+    },
+    {
+      "id": "4e3d90c7a64f2fed74f0",
+      "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.27068",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T17:55:25Z",
+      "excerpt": ""
+    },
+    {
+      "id": "f2d0b1a594bee83f76d2",
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.27067",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T17:54:57Z",
+      "excerpt": ""
+    },
+    {
+      "id": "fe32150d857278d64d1c",
+      "title": "TrialCopilot: An agentic AI system for target trial emulation using real-world data",
+      "url": "https://arxiv.org/abs/2612.27064",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T17:53:18Z",
+      "excerpt": ""
+    },
+    {
+      "id": "9cbad149856e8b485799",
+      "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+      "url": "https://arxiv.org/abs/2612.27063",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T17:52:58Z",
+      "excerpt": ""
+    },
+    {
+      "id": "3d604ba98be5c8735869",
+      "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+      "url": "https://arxiv.org/abs/2612.27056",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T17:50:44Z",
+      "excerpt": ""
+    },
+    {
+      "id": "13b2e7f346bb77c6bb7c",
+      "title": "Search-and-Learn Faster by Rerooting Levin Tree Search",
+      "url": "https://arxiv.org/abs/2612.27053",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T17:49:50Z",
+      "excerpt": ""
+    },
+    {
+      "id": "6ea3bc9067fb892a18f9",
+      "title": "Scheduler-Aware Evaluation of Job Duration Prediction in HPC Scheduling",
+      "url": "https://arxiv.org/abs/2612.27045",
+      "category": "Cloud & distributed systems",
+      "source": "arXiv",
+      "published": "2026-12-16T17:46:51Z",
+      "excerpt": ""
+    },
+    {
+      "id": "2e2ff981b44e151d9393",
+      "title": "Sampling Rate Scaling in Automatic Modulation Classification",
+      "url": "https://arxiv.org/abs/2612.27042",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:45:19Z",
+      "excerpt": ""
+    },
+    {
+      "id": "2a9f0ee2325124364b02",
+      "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+      "url": "https://arxiv.org/abs/2612.27039",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:44:31Z",
+      "excerpt": ""
+    },
+    {
+      "id": "cd33b00c87e1e03258fd",
+      "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+      "url": "https://arxiv.org/abs/2612.27035",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:40:35Z",
+      "excerpt": ""
+    },
+    {
+      "id": "d683e49a70c46ecbf9e6",
+      "title": "Fast Weight External Memory",
+      "url": "https://arxiv.org/abs/2612.27029",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T17:37:31Z",
+      "excerpt": ""
+    },
+    {
+      "id": "b71b5c13c1c04279a535",
+      "title": "Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work",
+      "url": "https://arxiv.org/abs/2612.27012",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T17:29:03Z",
+      "excerpt": ""
+    },
+    {
+      "id": "4b0ebc9ff4968ddb23d1",
+      "title": "Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay",
+      "url": "https://arxiv.org/abs/2612.27006",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:24:09Z",
+      "excerpt": ""
+    },
+    {
+      "id": "1702d609affe31719cd8",
+      "title": "Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
+      "url": "https://arxiv.org/abs/2612.26997",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:20:18Z",
+      "excerpt": ""
+    },
+    {
+      "id": "524ac531d26dc74a661e",
+      "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.26994",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:18:49Z",
+      "excerpt": ""
+    },
+    {
+      "id": "ef8536d0452678ba1c5c",
+      "title": "Semantics over structure - on the importance of Grounding Concept Embeddings",
+      "url": "https://arxiv.org/abs/2612.26993",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T17:18:43Z",
+      "excerpt": ""
+    },
+    {
+      "id": "20f36357d5c7cb622889",
+      "title": "Approximation Regret for Combinatorial Bandits via Feasible Linearizations",
+      "url": "https://arxiv.org/abs/2612.26992",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:17:35Z",
+      "excerpt": ""
+    },
+    {
+      "id": "48a7d64250d58136d8bd",
+      "title": "Gauge Freedom as a Numerical Design Variable",
+      "url": "https://arxiv.org/abs/2612.26990",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:16:52Z",
+      "excerpt": ""
+    },
+    {
+      "id": "f50e3d9bbb3755e8565e",
+      "title": "Computationally Efficient Minimax Estimation of Sliced Wasserstein Distances",
+      "url": "https://arxiv.org/abs/2612.26989",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:16:35Z",
+      "excerpt": ""
+    },
+    {
+      "id": "2c7eaae6ebc2fdcdf84c",
+      "title": "Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning",
+      "url": "https://arxiv.org/abs/2612.26987",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:15:54Z",
+      "excerpt": ""
+    },
+    {
+      "id": "9eaa9e6b810dd0a3504d",
+      "title": "Channel-Partitioned Neural Models for Irregular Multivariate Time Series Prediction",
+      "url": "https://arxiv.org/abs/2612.26980",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:12:11Z",
+      "excerpt": ""
+    },
+    {
+      "id": "cf5b67b424fc953279f0",
+      "title": "PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination",
+      "url": "https://arxiv.org/abs/2612.26977",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:11:24Z",
+      "excerpt": ""
+    },
+    {
+      "id": "67fdd9aa5938485793b8",
+      "title": "Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation",
+      "url": "https://arxiv.org/abs/2612.26974",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T17:10:22Z",
+      "excerpt": ""
+    },
+    {
+      "id": "fe74e0143460f27cd12e",
+      "title": "StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents",
+      "url": "https://arxiv.org/abs/2612.26972",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T17:08:50Z",
+      "excerpt": ""
+    },
+    {
+      "id": "619b5d6f89363ce20b86",
+      "title": "A Hybrid Lightweight DNN Framework for Artificial Degreening Detection in Lemons Leveraging Hyperspectral Imaging",
+      "url": "https://arxiv.org/abs/2612.26969",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T17:06:51Z",
+      "excerpt": ""
+    },
+    {
+      "id": "706ada98d203287dd245",
+      "title": "Agent-Driven Optimization for Semantic Query Plans",
+      "url": "https://arxiv.org/abs/2612.26961",
+      "category": "Data engineering",
+      "source": "arXiv",
+      "published": "2026-12-16T17:00:33Z",
+      "excerpt": ""
+    },
+    {
+      "id": "1a5bb8457520cbe2fcf2",
+      "title": "Generative Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2612.26960",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T16:59:45Z",
+      "excerpt": ""
+    },
+    {
+      "id": "4f9e4862c3773b176617",
+      "title": "Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps",
+      "url": "https://arxiv.org/abs/2612.26952",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T16:54:08Z",
+      "excerpt": ""
+    },
+    {
+      "id": "7902ca50a0ddc27e88f3",
+      "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+      "url": "https://arxiv.org/abs/2612.26947",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T16:51:48Z",
+      "excerpt": ""
+    },
+    {
+      "id": "90535d38f77c257280ea",
+      "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+      "url": "https://arxiv.org/abs/2612.26944",
+      "category": "Machine learning",
+      "source": "arXiv",
+      "published": "2026-12-16T16:50:31Z",
+      "excerpt": ""
+    },
+    {
+      "id": "26be85912f6bd11ddc33",
+      "title": "EtherWM: Large Video Models for Minute-Long Robot World Modeling",
+      "url": "https://arxiv.org/abs/2612.26939",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T16:49:08Z",
+      "excerpt": ""
+    },
+    {
+      "id": "4ea557acbcafbf24ff3c",
+      "title": "Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging",
+      "url": "https://arxiv.org/abs/2612.26938",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T16:48:35Z",
+      "excerpt": ""
+    },
+    {
+      "id": "d720bc99767b45ab182c",
+      "title": "Human brain maps shape psychological response profiles in LLMs",
+      "url": "https://arxiv.org/abs/2612.26929",
+      "category": "AI",
+      "source": "arXiv",
+      "published": "2026-12-16T16:44:32Z",
+      "excerpt": ""
+    },
+    {
       "id": "02f3218d09bfad76467f",
       "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
       "url": "https://arxiv.org/abs/2612.25148",
@@ -539,546 +1079,6 @@
       "source": "arXiv",
       "published": "2026-12-15T16:22:24Z",
       "excerpt": ""
-    },
-    {
-      "id": "c1923396ece03d8bac02",
-      "title": "Computed Torque Controls Any Chain Through Implicit Force-Sensorless Actuation Models",
-      "url": "https://arxiv.org/abs/2612.23672",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T03:48:21Z",
-      "excerpt": ""
-    },
-    {
-      "id": "26cced0ce119846f6a84",
-      "title": "StrWAEs to Invariant Representations",
-      "url": "https://arxiv.org/abs/2612.23671",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T03:46:47Z",
-      "excerpt": ""
-    },
-    {
-      "id": "d0fc8188f99046a9b32d",
-      "title": "LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors",
-      "url": "https://arxiv.org/abs/2612.23670",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T03:46:28Z",
-      "excerpt": ""
-    },
-    {
-      "id": "585b284c5dd3b553e45a",
-      "title": "ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow",
-      "url": "https://arxiv.org/abs/2612.23665",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T03:41:51Z",
-      "excerpt": ""
-    },
-    {
-      "id": "5c68d7346671c7959993",
-      "title": "InDIM: Compact Encoders for Indian Languages",
-      "url": "https://arxiv.org/abs/2612.23664",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T03:39:53Z",
-      "excerpt": ""
-    },
-    {
-      "id": "3d79a04d73ff84f8eab5",
-      "title": "STAR-EEG: Sparse-to-Dense Topology-Aware Residual Learning for EEG Reconstruction",
-      "url": "https://arxiv.org/abs/2612.23663",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T03:38:38Z",
-      "excerpt": ""
-    },
-    {
-      "id": "50bb3cfe87e4ab1d3c7b",
-      "title": "CrossDICE: Cross-Domain Offline Reinforcement Learning via Stationary Distribution Correction Estimation",
-      "url": "https://arxiv.org/abs/2612.23656",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T03:33:29Z",
-      "excerpt": ""
-    },
-    {
-      "id": "c12357cb1acdd0eec9cf",
-      "title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
-      "url": "https://arxiv.org/abs/2612.23655",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T03:31:37Z",
-      "excerpt": ""
-    },
-    {
-      "id": "ccd40e8ac6ff5e6a8f7e",
-      "title": "Beyond Voting: Learning Internal Correction from Answer Competition",
-      "url": "https://arxiv.org/abs/2612.23653",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T03:27:24Z",
-      "excerpt": ""
-    },
-    {
-      "id": "78be5370e3dac725f87e",
-      "title": "DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems",
-      "url": "https://arxiv.org/abs/2612.23651",
-      "category": "Security",
-      "source": "arXiv",
-      "published": "2026-12-15T03:22:55Z",
-      "excerpt": ""
-    },
-    {
-      "id": "165590b647efa07ae078",
-      "title": "Not Done Yet: Preserving Resource Obligations for Opaque Agent Tools",
-      "url": "https://arxiv.org/abs/2612.23645",
-      "category": "Security",
-      "source": "arXiv",
-      "published": "2026-12-15T03:15:37Z",
-      "excerpt": ""
-    },
-    {
-      "id": "0ed38bdbc4b76ee7a9e7",
-      "title": "DraftForge: Dimensioned Engineering Drawings to CadQuery",
-      "url": "https://arxiv.org/abs/2612.23643",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T03:15:10Z",
-      "excerpt": ""
-    },
-    {
-      "id": "64640d61224af96d3895",
-      "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
-      "url": "https://arxiv.org/abs/2612.23640",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T03:13:23Z",
-      "excerpt": ""
-    },
-    {
-      "id": "cc9f11ce0994548a1e38",
-      "title": "End-to-End Condition Monitoring of a VFD-Driven Induction Motor Using Commercial IO-Link Vibration Sensors and a 1D Convolutional Neural Network",
-      "url": "https://arxiv.org/abs/2612.23637",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T03:11:42Z",
-      "excerpt": ""
-    },
-    {
-      "id": "ced06ff6ef74089de546",
-      "title": "PULSE: Memory Contention-Aware Resource Orchestration for Video Analytics on a Shared AI-RAN GPU",
-      "url": "https://arxiv.org/abs/2612.23636",
-      "category": "Cloud & distributed systems",
-      "source": "arXiv",
-      "published": "2026-12-15T03:11:12Z",
-      "excerpt": ""
-    },
-    {
-      "id": "56dd3815caa78c4383a4",
-      "title": "SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs",
-      "url": "https://arxiv.org/abs/2612.23635",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T03:11:05Z",
-      "excerpt": ""
-    },
-    {
-      "id": "0e971aebc91e95e06778",
-      "title": "Studying and Benchmarking Automated Test Generation for SQL",
-      "url": "https://arxiv.org/abs/2612.23632",
-      "category": "Software engineering",
-      "source": "arXiv",
-      "published": "2026-12-15T03:05:12Z",
-      "excerpt": ""
-    },
-    {
-      "id": "24e52c9330379c9a9ed7",
-      "title": "DuET-MD: Training-Free Rare-Event Steering for Frozen Molecular Dynamics Surrogates",
-      "url": "https://arxiv.org/abs/2612.23629",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T02:58:22Z",
-      "excerpt": ""
-    },
-    {
-      "id": "8e12046e289b65b0473d",
-      "title": "Finding scientific opportunities for artificial intelligence",
-      "url": "https://arxiv.org/abs/2612.23625",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T02:55:52Z",
-      "excerpt": ""
-    },
-    {
-      "id": "fdd82a386fc80cc6e911",
-      "title": "RSI-Index: Large-Scale Evaluation Infrastructure for Recursive Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.23623",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T02:55:24Z",
-      "excerpt": ""
-    },
-    {
-      "id": "60f373f3b8d14d8bde91",
-      "title": "DeciDB: In-Database Processing of Decision Queries",
-      "url": "https://arxiv.org/abs/2612.23612",
-      "category": "Data engineering",
-      "source": "arXiv",
-      "published": "2026-12-15T02:45:25Z",
-      "excerpt": ""
-    },
-    {
-      "id": "6cd33e13869f3e35680a",
-      "title": "MDN-based Probabilistic CKM Learning with Spatially Sparse Data in Dynamic and Uncertain Wireless Environments",
-      "url": "https://arxiv.org/abs/2612.23609",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T02:42:06Z",
-      "excerpt": ""
-    },
-    {
-      "id": "043b7117746c9b363aca",
-      "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",
-      "url": "https://arxiv.org/abs/2612.23605",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T02:40:09Z",
-      "excerpt": ""
-    },
-    {
-      "id": "fb11ab8661867783c0ce",
-      "title": "Nonparametric Graphical Models for Distributional Random Objects",
-      "url": "https://arxiv.org/abs/2612.23604",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T02:39:25Z",
-      "excerpt": ""
-    },
-    {
-      "id": "9b205f5d2605095058fd",
-      "title": "VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation",
-      "url": "https://arxiv.org/abs/2612.23601",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T02:38:04Z",
-      "excerpt": ""
-    },
-    {
-      "id": "31deb04cba13cdc963e3",
-      "title": "DocsQA: A Benchmark for Documentation Retrieval and Answer Coverage in Developer Support",
-      "url": "https://arxiv.org/abs/2612.23599",
-      "category": "Software engineering",
-      "source": "arXiv",
-      "published": "2026-12-15T02:36:44Z",
-      "excerpt": ""
-    },
-    {
-      "id": "e59027aadb3d28a520d3",
-      "title": "Residual Geometry as a Diagnostic for Hidden Failure Modes in Fast Language Model Compression",
-      "url": "https://arxiv.org/abs/2612.23595",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T02:34:47Z",
-      "excerpt": ""
-    },
-    {
-      "id": "b03fb3b782c429681fd3",
-      "title": "On-premises machine translation of Japanese medical lecture slides into English: a blinded comparison with cloud-based services and human translation",
-      "url": "https://arxiv.org/abs/2612.23587",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T02:25:28Z",
-      "excerpt": ""
-    },
-    {
-      "id": "b6597edb80f851b2349a",
-      "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
-      "url": "https://arxiv.org/abs/2612.23584",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T02:21:20Z",
-      "excerpt": ""
-    },
-    {
-      "id": "42551dadd5ef52757479",
-      "title": "AI as Additional Intelligence: A Measurable Standard for Human Augmentation",
-      "url": "https://arxiv.org/abs/2612.23579",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T02:14:54Z",
-      "excerpt": ""
-    },
-    {
-      "id": "53e2502d07f361b53431",
-      "title": "UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra",
-      "url": "https://arxiv.org/abs/2612.23572",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T02:02:26Z",
-      "excerpt": ""
-    },
-    {
-      "id": "e16b964c75596badc186",
-      "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
-      "url": "https://arxiv.org/abs/2612.23566",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T01:56:22Z",
-      "excerpt": ""
-    },
-    {
-      "id": "b3df34f6051c22b47f04",
-      "title": "Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab",
-      "url": "https://arxiv.org/abs/2612.23560",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T01:51:14Z",
-      "excerpt": ""
-    },
-    {
-      "id": "f534592a749afa79de58",
-      "title": "Ambiguity-Aware AI Auditing: A Risk-Based Governance Framework for Psychiatric Decision Support",
-      "url": "https://arxiv.org/abs/2612.23553",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T01:43:13Z",
-      "excerpt": ""
-    },
-    {
-      "id": "9246b25bb46b8fadb2c2",
-      "title": "Channel-Robust Radio Frequency Fingerprinting Using Low-Cost Commodity Wi-Fi Chips",
-      "url": "https://arxiv.org/abs/2612.23552",
-      "category": "Security",
-      "source": "arXiv",
-      "published": "2026-12-15T01:42:50Z",
-      "excerpt": ""
-    },
-    {
-      "id": "bc17810ac6998f37caa4",
-      "title": "How Far Can Associative Learning Take a Pretrained Language Model?",
-      "url": "https://arxiv.org/abs/2612.23547",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T01:37:52Z",
-      "excerpt": ""
-    },
-    {
-      "id": "a486cfe1f92b68571074",
-      "title": "NLS: Native Local Search for Asymmetric Routing via Learned Guidance",
-      "url": "https://arxiv.org/abs/2612.23542",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T01:32:42Z",
-      "excerpt": ""
-    },
-    {
-      "id": "ee2bde3baf2cc31597b9",
-      "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
-      "url": "https://arxiv.org/abs/2612.23541",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T01:30:35Z",
-      "excerpt": ""
-    },
-    {
-      "id": "91d7cd47b6220fdf54d9",
-      "title": "What Does a Passing Data-Quality Test Establish? A Critical Survey of Validation Oracles in Data Pipelines",
-      "url": "https://arxiv.org/abs/2612.23535",
-      "category": "Software engineering",
-      "source": "arXiv",
-      "published": "2026-12-15T01:26:02Z",
-      "excerpt": ""
-    },
-    {
-      "id": "9446a5fe558613250e97",
-      "title": "CoKV: Accelerating Multi-Agent Serving with KV Page Ownership",
-      "url": "https://arxiv.org/abs/2612.23532",
-      "category": "Cloud & distributed systems",
-      "source": "arXiv",
-      "published": "2026-12-15T01:21:19Z",
-      "excerpt": ""
-    },
-    {
-      "id": "0a5a6c144eb32fd2fa49",
-      "title": "CoRE: An Agentic Framework for Relational Schema Evolution",
-      "url": "https://arxiv.org/abs/2612.23517",
-      "category": "Data engineering",
-      "source": "arXiv",
-      "published": "2026-12-15T01:04:12Z",
-      "excerpt": ""
-    },
-    {
-      "id": "7bc7349637feabe5562e",
-      "title": "Human-as-a-Sensor: Inferring Individual States from Teammates Alone via Latent Group State Modeling",
-      "url": "https://arxiv.org/abs/2612.23516",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T01:02:22Z",
-      "excerpt": ""
-    },
-    {
-      "id": "225b6041502c35324a67",
-      "title": "Unfreezing Fast Transforms: Trainable Quantum Circuits for Tensor Completion",
-      "url": "https://arxiv.org/abs/2612.23515",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T00:59:56Z",
-      "excerpt": ""
-    },
-    {
-      "id": "e235f0eecace944e4de7",
-      "title": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.23512",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T00:55:26Z",
-      "excerpt": ""
-    },
-    {
-      "id": "3b7eb018cd8366cdd7ab",
-      "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
-      "url": "https://arxiv.org/abs/2612.23508",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T00:49:13Z",
-      "excerpt": ""
-    },
-    {
-      "id": "df34f9eb5c2f7f51fe1e",
-      "title": "Using Metareasoning for Strategy Guidance during Troubleshooting",
-      "url": "https://arxiv.org/abs/2612.23505",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T00:47:19Z",
-      "excerpt": ""
-    },
-    {
-      "id": "a3e07b95532e791c34e6",
-      "title": "QIFSXAI-CGM: Reliability-Aware Quantum-Inspired Feature Selection for Glucose Estimation and Glycemic State Classification from Multimodal Wearable Signals",
-      "url": "https://arxiv.org/abs/2612.23494",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T00:30:42Z",
-      "excerpt": ""
-    },
-    {
-      "id": "979c15b9a30b46f3933c",
-      "title": "From No Resource to Low Resource: Benchmarking Machine Translation on Oinam-English CONversational (ONE-CON) Dataset",
-      "url": "https://arxiv.org/abs/2612.23486",
-      "category": "Data engineering",
-      "source": "arXiv",
-      "published": "2026-12-15T00:15:28Z",
-      "excerpt": ""
-    },
-    {
-      "id": "cf491ddd88c651658245",
-      "title": "Open Perception Error Models for Connected and Autonomous Driving",
-      "url": "https://arxiv.org/abs/2612.23484",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-15T00:13:27Z",
-      "excerpt": ""
-    },
-    {
-      "id": "20f489dd39648c353119",
-      "title": "Refuting the RTD, NCTD, and Stable Sample Compression Conjectures",
-      "url": "https://arxiv.org/abs/2612.23478",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-15T00:06:57Z",
-      "excerpt": ""
-    },
-    {
-      "id": "ed731e941f89e39cf14b",
-      "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
-      "url": "https://arxiv.org/abs/2612.23474",
-      "category": "Software engineering",
-      "source": "arXiv",
-      "published": "2026-12-15T00:04:37Z",
-      "excerpt": ""
-    },
-    {
-      "id": "24e046b338f30bd0390d",
-      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
-      "url": "https://arxiv.org/abs/2612.23467",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-14T23:55:22Z",
-      "excerpt": ""
-    },
-    {
-      "id": "3b79b763a6d28028640f",
-      "title": "An Empirical Study of Optimization-Type-Aware Test Generation for Compiler Fault Localization",
-      "url": "https://arxiv.org/abs/2612.23462",
-      "category": "Software engineering",
-      "source": "arXiv",
-      "published": "2026-12-14T23:48:07Z",
-      "excerpt": ""
-    },
-    {
-      "id": "2e7296fc83587ac4226a",
-      "title": "Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination",
-      "url": "https://arxiv.org/abs/2612.23458",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-14T23:42:54Z",
-      "excerpt": ""
-    },
-    {
-      "id": "53e240ffcda07d83d9a6",
-      "title": "Arm Elimination is Optimal for Linear Bandits",
-      "url": "https://arxiv.org/abs/2612.23457",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-14T23:41:27Z",
-      "excerpt": ""
-    },
-    {
-      "id": "4727299335316ae04a1c",
-      "title": "Estimating counts and their uncertainty with generalized adjusted probabilistic classify and count",
-      "url": "https://arxiv.org/abs/2612.23455",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-14T23:39:40Z",
-      "excerpt": ""
-    },
-    {
-      "id": "a41dceff51a24f5e4d27",
-      "title": "Attention: Demystifying the Foundations of Transformers for Statisticians and Data Scientists",
-      "url": "https://arxiv.org/abs/2612.23450",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-14T23:27:30Z",
-      "excerpt": ""
-    },
-    {
-      "id": "e5ca0f2cd1e2d6dbe92a",
-      "title": "A multi-region AIS dataset with temporally aligned maritime context for vessel trajectory forecasting",
-      "url": "https://arxiv.org/abs/2612.23444",
-      "category": "Machine learning",
-      "source": "arXiv",
-      "published": "2026-12-14T23:23:46Z",
-      "excerpt": ""
-    },
-    {
-      "id": "d47c114c95bb0ff6b0c2",
-      "title": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
-      "url": "https://arxiv.org/abs/2612.23441",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-14T23:21:48Z",
-      "excerpt": ""
-    },
-    {
-      "id": "8c429b6471d3940d2987",
-      "title": "MANTA: Medical Answers, Natively from Text And images",
-      "url": "https://arxiv.org/abs/2612.23439",
-      "category": "AI",
-      "source": "arXiv",
-      "published": "2026-12-14T23:20:02Z",
-      "excerpt": ""
     }
   ],
   "repositories": [
@@ -1097,23 +1097,6 @@
     }
   ],
   "events": [
-    {
-      "id": "eindhoven-data-asml-2026-12-16",
-      "title": "Eindhoven Data Community x ASML | XXL Edition",
-      "url": "https://www.meetup.com/nl-nl/eindhoven-data-community/events/317101138/",
-      "category": "Data & AI",
-      "source": "Organizer listing (indexed)",
-      "organizer": "Eindhoven Data Community and ASML",
-      "description": "Technical talks and workshops on data, AI and engineering at the ASML campus.",
-      "start": "2026-12-16T12:00:00+01:00",
-      "end": "2026-12-16T18:30:00+01:00",
-      "timezone": "Europe/Amsterdam",
-      "location": "Veldhoven — ASML campus",
-      "mode": "physical",
-      "cost": "paid",
-      "verified": "2026-12-06T00:00:00+01:00",
-      "status": "scheduled"
-    },
     {
       "id": "cloud-2-endpoint-2027-01-19",
       "title": "Cloud 2 Endpoint #1",
@@ -1152,33 +1135,33 @@
   "sources": {
     "arxiv": {
       "status": "ok",
-      "last_success": "2026-12-16T17:26:39.466134Z",
-      "checked": "2026-12-16T17:26:39.466134Z",
+      "last_success": "2026-12-17T13:30:40.289747Z",
+      "checked": "2026-12-17T13:30:40.289747Z",
       "etag": null,
       "modified": null
     },
     "github:MonaDaylamian/Platform-Compass": {
-      "status": "failed",
-      "last_success": "2026-12-15T02:14:24.715634Z",
-      "checked": "2026-12-16T17:26:39.466134Z",
+      "status": "ok",
+      "last_success": "2026-12-17T13:30:40.289747Z",
+      "checked": "2026-12-17T13:30:40.289747Z",
       "etag": null,
       "modified": null
     },
     "curated-events": {
       "status": "ok",
-      "last_success": "2026-12-16T17:26:39.466134Z",
-      "checked": "2026-12-16T17:26:39.466134Z",
+      "last_success": "2026-12-17T13:30:40.289747Z",
+      "checked": "2026-12-17T13:30:40.289747Z",
       "etag": null,
       "modified": null
     }
   },
   "report": {
-    "checked": "2026-12-16T17:26:39.466134Z",
-    "retrieved": 65,
+    "checked": "2026-12-17T13:30:40.289747Z",
+    "retrieved": 66,
     "accepted": 63,
-    "rejected": 2,
+    "rejected": 3,
     "deduplicated": 0,
-    "source_failures": 1,
-    "duration_ms": 473
+    "source_failures": 0,
+    "duration_ms": 2806
   }
 }
