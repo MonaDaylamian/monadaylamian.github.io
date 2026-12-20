@@ -1135,33 +1135,33 @@
   "sources": {
     "arxiv": {
       "status": "ok",
-      "last_success": "2026-12-19T12:33:49.106782Z",
-      "checked": "2026-12-19T12:33:49.106782Z",
+      "last_success": "2026-12-20T12:39:37.224798Z",
+      "checked": "2026-12-20T12:39:37.224798Z",
       "etag": null,
       "modified": null
     },
     "github:MonaDaylamian/Platform-Compass": {
       "status": "ok",
-      "last_success": "2026-12-19T12:33:49.106782Z",
-      "checked": "2026-12-19T12:33:49.106782Z",
+      "last_success": "2026-12-20T12:39:37.224798Z",
+      "checked": "2026-12-20T12:39:37.224798Z",
       "etag": null,
       "modified": null
     },
     "curated-events": {
       "status": "ok",
-      "last_success": "2026-12-19T12:33:49.106782Z",
-      "checked": "2026-12-19T12:33:49.106782Z",
+      "last_success": "2026-12-20T12:39:37.224798Z",
+      "checked": "2026-12-20T12:39:37.224798Z",
       "etag": null,
       "modified": null
     }
   },
   "report": {
-    "checked": "2026-12-19T12:33:49.106782Z",
+    "checked": "2026-12-20T12:39:37.224798Z",
     "retrieved": 66,
     "accepted": 63,
     "rejected": 3,
     "deduplicated": 0,
     "source_failures": 0,
-    "duration_ms": 1402
+    "duration_ms": 1083
   }
 }
